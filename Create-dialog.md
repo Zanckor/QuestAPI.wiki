@@ -8,7 +8,7 @@ As quest json, to create a new dialog, you just need to add a json file on dialo
 
 * DialogTitle: This is a help to develepor, so you can recognize easily what dialogue are you editing.
 
-* DialogText: String thatwill be displayed to player.
+* DialogText: String that will be displayed to player.
 
 * Requirements:
   * Type: QUEST or DIALOG, you can selected what type of requirements you wantto check of player.
