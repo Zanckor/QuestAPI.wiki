@@ -9,6 +9,9 @@ As a developer you don't need to worry about adding external files so users can 
   * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
 
 
+***
+
+
 
 * Give access to dialogues to players
   * A
