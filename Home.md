@@ -9,11 +9,6 @@ As a developer you don't need to worry about adding external files so users can 
   * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
   * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
 ***
-* Give access to dialogues to players
-  * A
-  * B
-  * C
-***
 * Create custom quests
   * [Create new quest type](https://github.com/Zanckor/QuestAPI/wiki/Create-new-quest-type)
 ***
