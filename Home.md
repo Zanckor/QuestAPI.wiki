@@ -15,7 +15,5 @@ As a developer you don't need to worry about adding external files so users can 
   * C
 ***
 * Create custom quests
-  * A
-  * B
-  * C
+  * [Create new quest type](https://github.com/Zanckor/QuestAPI/wiki/Create-new-quest-type)
 ***
