@@ -5,9 +5,8 @@ QuestAPI is an API which helps modders and pack builders to easily create portab
 As a developer you don't need to worry about adding external files so users can access to your missions, you just need to add the files in your mod to automatically create itself in the player world.
 
 * Add quest and dialogues with pre-made templates
-  * [Quest](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
-  * B
-  * C
+  * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
+  * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
 
 
 
