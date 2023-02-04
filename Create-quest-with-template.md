@@ -40,7 +40,7 @@ Since you want to create a quest based on a created template, you just need to a
 
 
 
-## Structure: 
+## Structure example: 
 ```
 {
   "id": "recollect_items",
