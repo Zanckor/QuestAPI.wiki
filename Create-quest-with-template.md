@@ -1,22 +1,21 @@
-Quest with template
+# Quest with template
 
 Since you want to create a quest based on a created template, you just need to add a json file on quest resource location.
 
-Structure explained:
-
+## Structure explained:
 
 * ID: Unique string to identify your quest, it hae to be the same that json name without .json extension. Cannot have spaces
 * Title: Whatever title you want to be displayed on quest log and quest tracked screens. They can have spaces
 * Quest_Type: Type of your quest, you can take a look on `example - questtype - ClassHandler` to check what each handler does. Quest types:
- - INTERACT_ENTITY
- - KILL
- - MOVE_TO
- - PROTECT_ENTITY
- - RECOLLECT
+>  - INTERACT_ENTITY
+>  - KILL
+>  - MOVE_TO
+>  - PROTECT_ENTITY
+>  - RECOLLECT
 * Quest_Target: It's a List of strings, it determines what a player have to do to complete a quest. Depending on what type of quest you want, you need to put different type of strings:
- - Entity target: "entity.namespace.entity" / "entity.minecraft.cow"
- - Coords (MOVE_TO): "X", "Y", "Z" (Strings)
- - Item target: "namespace:item" / "minecraft:iron_ingot"
+>  - Entity target: "entity.namespace.entity" / "entity.minecraft.cow"
+>  - Coords (MOVE_TO): "X", "Y", "Z" (Strings)
+>  - Item target: "namespace:item" / "minecraft:iron_ingot"
 * Target_Quantity: As the Quest_Target, it's a List, but you need to specify the quantity (in order) to complete your quest
 * hasTimeLimit: Boolean, determines if you want to have a timer on your quest
 * timeLimitInSeconds: Integer of how long your time limit is. (In case of PROTECT_ENTITY quest, it's set to put the amount of time player needs to protect entity)
@@ -27,38 +26,11 @@ Structure explained:
 * Reward_Quantity: As the Target_Quantity, it's a List of how much quantity of reward player will get.
 
 
-Structure: 
-
- {
-  "id": "String",
-  "title": "String",
-  "quest_type": "String",
-  "quest_target": [
-    "String",
-    "String"
-  ],
-  "target_quantity": [
-    Integer,
-    Integer
-  ],
-  "hasTimeLimit": Boolean,
-  "timeLimitInSeconds": Integer,
-  "requirements_type": "String",
-  "requirements_min": Integer,
-  "requirements_max": Integer,
-  "reward_type": "String",
-  "reward": [
-    "String",
-    "String"
-  ],
-  "reward_quantity": [
-    Integer,
-    Integer
-  ]
- }
+## Structure: 
+![image](https://user-images.githubusercontent.com/47495541/216773149-b046e8ed-3d69-455a-9c2f-048b7ed58665.png)
 
 
-Resource Locations
+# Resource Locations
 
-Quest (.json)
+## Quest (.json)
 Quest files that will be used by the server as template to give quests have to go in `resources/assets/<modid>/quest`.
