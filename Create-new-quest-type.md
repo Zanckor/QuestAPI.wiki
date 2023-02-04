@@ -49,4 +49,4 @@ After that, you need to create your custom EnumClass, and register your Quest Ty
 
 ***
 
-Next of that, you need to put your enum value from `YourEnumClass.QUEST_TYPE` on "quest_type", inside of your quest.json. 
+Next of that, you need to put your enum value from `YourEnumClass.QUEST_TYPE` on "quest_type", inside of your quest.json.
