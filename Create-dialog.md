@@ -13,7 +13,7 @@ As quest json, to create a new dialog, you just need to add a json file on dialo
 * Requirements:
   * Type: QUEST or DIALOG, you can selected what type of requirements you wantto check of player.
 
-  * Global_ID: String of dialogue.json that you want to check (Add content if you selected DIALOG, else put "")
+  * Global_ID: String of dialogue that you want to check (Add content if you selected DIALOG, else put "")
 
   * DIALOG_ID: Integer of what dialog text you want to check (Add content if you selected DIALOG, else put null)
 
