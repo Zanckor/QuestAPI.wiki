@@ -18,8 +18,9 @@ Since you want to create a quest based on a created template, you just need to a
 
 * **Quest_Target**: It's a List of strings, it determines what a player have to do to complete a quest. Depending on what type of quest you want, you need to put different type of strings:
 >  - Entity target: "entity.namespace.entity" | "entity.minecraft.cow"
->  - Coords (MOVE_TO): "X", "Y", "Z" (Strings)
 >  - Item target: "namespace:item" | "minecraft:iron_ingot"
+>  - Coords (MOVE_TO): "X", "Y", "Z" (Strings)
+
 
 
 * **Target_Quantity**: As the Quest_Target, it's a List, but you need to specify the quantity (in order) to complete your quest
