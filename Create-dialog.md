@@ -51,3 +51,8 @@ As quest json, to create a new dialog, you just need to add a json file on dialo
 [Structure example - One dialog](https://github.com/Zanckor/QuestAPI/wiki/Dialog-Structure---One-Dialog)
 
 [Structure example - Full conversation](https://github.com/Zanckor/QuestAPI/wiki/Structure-Example---Full-conversation)
+
+# Resource Locations
+
+## Quest (.json)
+Quest files that will be used by the server as template to give quests have to go in `resources/data/<modid>/dialog`.
