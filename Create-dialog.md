@@ -54,5 +54,5 @@ As quest json, to create a new dialog, you just need to add a json file on dialo
 
 # Resource Locations
 
-## Quest (.json)
+## Dialog (.json)
 Quest files that will be used by the server as template to give quests have to go in `resources/data/<modid>/dialog`.
