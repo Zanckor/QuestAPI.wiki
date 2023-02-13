@@ -18,3 +18,6 @@ As a developer you don't need to worry about adding external files so users can 
   * [Quest Requirement](https://github.com/Zanckor/QuestAPI/wiki/Create-new-quest-requirement)
   * [Reward Type](https://github.com/Zanckor/QuestAPI/wiki/Create-new-reward-type)
 ***
+
+* Give players access to read dialogue
+  * [NPC Quest](https://github.com/Zanckor/QuestAPI/wiki/Add-NPC's)
