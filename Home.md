@@ -9,7 +9,7 @@ As a developer you don't need to worry about adding external files so users can 
   * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
   * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
 
-### Note: Your dialogs and quests are automatically renamed to modid + id.
+## Note: Your dialogs and quests are automatically renamed to modid + id.
 ***
 * Create custom quests
   * [Create new quest type](https://github.com/Zanckor/QuestAPI/wiki/Create-new-quest-type)
