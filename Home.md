@@ -11,6 +11,10 @@ As a developer you don't need to worry about adding external files so users can 
 
 **Note: Your dialogs and quests are automatically renamed to modid + id.**
 ***
-* Create custom quests
-  * [Create new quest type](https://github.com/Zanckor/QuestAPI/wiki/Create-new-quest-type)
+* Create custom handlers
+  * [Quest Type](https://github.com/Zanckor/QuestAPI/wiki/Create-new-quest-type) 
+  * [Dialog Option](https://github.com/Zanckor/QuestAPI/wiki/Create-new-dialog-option)
+  * [Dialog Requirement](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog-requirement)
+  * [Quest Requirement](https://github.com/Zanckor/QuestAPI/wiki/Create-new-quest-requirement)
+  * [Reward Type](https://github.com/Zanckor/QuestAPI/wiki/Create-new-reward-type)
 ***
