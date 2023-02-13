@@ -75,4 +75,4 @@ Since you want to create a quest based on a created template, you just need to a
 # Resource Locations
 
 ## Quest (.json)
-Quest files that will be used by the server as template to give quests have to go in `resources/assets/<modid>/quest`.
+Quest files that will be used by the server as template to give quests have to go in `resources/data/<modid>/quest`.
