@@ -7,7 +7,7 @@ If you want a way to player read dialogs with NPC's I will make a registry entit
 public class NPCEntity extends Cat {
 
 
-    private String dialogID = "collect_items_dialog";
+    private String dialogID = "questapi_collect_items_dialog";
 
     public NPCEntity(EntityType<? extends Cat> entityType, Level level) {
         super(entityType, level);
