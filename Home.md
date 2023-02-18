@@ -26,3 +26,5 @@ As a developer you don't need to worry about adding external files so users can 
 
 * Screen Registry
   * [Dialog Screen](https://github.com/Zanckor/QuestAPI/wiki/Screen-registry)
+
+Note: If you think that something can be improved, find any bug, or wanna point something not very intuitive you can DM me on Discord (Zanckor#6989)
