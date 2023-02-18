@@ -43,6 +43,8 @@ As quest json, to create a new dialog, you just need to add a json file on dialo
 
   * Global_ID | Dialog | Quest_ID: Same that requirements parameters.
 
+* IDENTIFIER: Unique identifier to use a specific dialog screen.
+
 
 ***
 
