@@ -21,3 +21,8 @@ As a developer you don't need to worry about adding external files so users can 
 
 * Give players access to read dialogue
   * [NPC Quest](https://github.com/Zanckor/QuestAPI/wiki/Add-NPC's)
+
+***
+
+* Screen Registry
+  * [Dialog Screen](https://github.com/Zanckor/QuestAPI/wiki/Screen-registry)
