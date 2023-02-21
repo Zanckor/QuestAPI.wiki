@@ -1,4 +1,5 @@
 # Welcome to the QuestAPI wiki!
+![](https://beeimg.com/images/v19484368184.png)
 
 QuestAPI is an API which helps modders and pack makers to easily create portable quests and dialogues between players and worlds.
 
