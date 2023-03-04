@@ -12,8 +12,7 @@ Since you want to create a quest based on a created template, you just need to a
 >  - INTERACT_ENTITY
 >  - KILL
 >  - MOVE_TO
->  - PROTECT_ENTITY
->  - RECOLLECT
+>  - COLLECT
 
 
 * **Quest_Target**: It's a List of strings, it determines what a player have to do to complete a quest. Depending on what type of quest you want, you need to put different type of strings:
@@ -42,32 +41,41 @@ Since you want to create a quest based on a created template, you just need to a
 
 
 ## Structure example: 
-```
-{
-  "id": "recollect_items",
-  "title": "Recollect items",
-  "quest_type": "RECOLLECT",
-  "quest_target": [
-    "minecraft:iron_ingot",
-    "minecraft:gold_ingot"
-  ],
-  "target_quantity": [
-    1,
-    2
-  ],
+```{
+  "id": "collect_items",
+  "title": "Collect items",
   "hasTimeLimit": false,
   "timeLimitInSeconds": 0,
-  "requirements_type": "XP",
-  "requirements_min": 0,
-  "requirements_max": 10,
-  "reward_type": "ITEM",
-  "reward": [
-    "minecraft:coal",
-    "minecraft:gold_ingot"
+  "goals": [
+    {
+      "type": "COLLECT",
+      "target": "minecraft:iron_ingot",
+      "amount": 1
+    },
+    {
+      "type": "COLLECT",
+      "target": "minecraft:gold_ingot",
+      "amount": 1
+    },
+    {
+      "type": "KILL",
+      "target": "minecraft:pig",
+      "amount": 1
+    }
   ],
-  "reward_quantity": [
-    64,
-    16
+  "rewards": [
+    {
+      "type": "ITEM",
+      "tag": "minecraft:coal",
+      "amount": 64
+    }
+  ],
+  "requirements": [
+    {
+      "type": "XP",
+      "requirements_min": 0,
+      "requirements_max": 10
+    }
   ]
 }
 ```
