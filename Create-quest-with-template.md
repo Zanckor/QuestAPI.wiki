@@ -7,10 +7,13 @@ Since you want to create a quest based on a created template, you just need to a
 * **ID**: Unique string to identify your quest, it hae to be the same that json name without .json extension.
 
 * **Title**: Whatever title you want to be displayed on quest log and quest tracked screens.
+***
 
 * **hasTimeLimit**: Boolean, determines if you want to have a timer on your quest
 
 * **timeLimitInSeconds**: Integer of how long your time limit is. (In case of PROTECT_ENTITY quest, it's set to put the amount of time player needs to protect entity)
+
+***
 
 * **Goals**: List of goals of your quest
 * **Type**: Type of your quest, you can take a look on `example - common - handler - questtype` to check what each handler does. Quest types:
@@ -22,15 +25,20 @@ Since you want to create a quest based on a created template, you just need to a
 * **Target**: Minecraft tag determining what is the quest target. F.e: minecraft:iron_ingot
 * **Amount**: Quantity of target to complete your quest.
 
+***
+
 * **Rewards**: A list of rewards player will earn when it completes the quest.
 * **Type**: Type of the reward, there is only ITEM, but you can create your own handlers.
 * **Tag**: Similar to Target of Goals, needs to be minecraft tag.
 * **Amount**: Quantity of the reward player will earn
 
+***
+
 * **Requirements**: A list of requirements player need to get the quest. Do not confuse with Dialog Requirement.
 * **Type**: Type of the requirement, there is only XP, but you can create your own handlers.
 * **Requirements_min/max**: Player needs to be between both requirements to be able to get the quest.
 
+***
 ## Structure example: 
 ```{
   "id": "collect_items",
