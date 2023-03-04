@@ -10,8 +10,9 @@ To create your own Screen, first of all you have to extend AbstractQuestTracked 
 
 ## QuestLog screen
 Similar to QuestTracked, but you need to extend AbstractQuestLog.
-
 After that you will be forced to implement "modifyScreen" method, this is the class init.
+
+
 Now, to add your custom class. you'll have to registry it:
 
 ```JAVA
