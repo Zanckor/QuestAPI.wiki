@@ -17,4 +17,5 @@ After that, inside "data" folder, create a folder where questapi jsons will be s
 Finally, data-driven jsons are stored inside questapi folder. For dialogs and quests, you just need to name them like the image above and put your jsons.
 
 Npc folder is explained in:
-
+  * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
+  * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
