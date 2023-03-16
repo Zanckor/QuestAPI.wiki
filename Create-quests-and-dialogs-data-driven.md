@@ -8,6 +8,8 @@ You need to keep next folder structure:
 
 ![image](https://user-images.githubusercontent.com/47495541/225716596-d822116b-6cd5-497a-8151-7eb4f42c5597.png)
 
+***
+
 It needs to be located, like all datapacks, inside saves, in whatever world you wanna be loaded.
 Then, create a folder where datapack will be stored, in this case it is called "questapi_datapack", you can call it however you want.
 After that, inside "data" folder, create a folder where questapi jsons will be stored. Note that if you name this "example_datapack", quests will be renamed to example_datapack_your_quest.json. Then, just create questapi folder, it needs to be exactly "questapi".
