@@ -22,6 +22,8 @@ As a developer you don't need to worry about adding external files so users can 
 
 * Give players access to read dialogue
   * [NPC Quest](https://github.com/Zanckor/QuestAPI/wiki/Add-NPC's)
+  * [NPC via CompoundTag](https://github.com/Zanckor/QuestAPI/wiki/NPC-via-CompountTag)
+  * [NPC via EntityType](https://github.com/Zanckor/QuestAPI/wiki/NPC-via-EntityType)
 
 ***
 
