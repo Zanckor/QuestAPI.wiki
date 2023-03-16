@@ -23,5 +23,9 @@ Entity type is a list of EntityTypes that, when interacted by player, displays r
 
 Dialog list, also a list, but determines what dialogs cna be displayed. Note that it needs to be final string, not just id, it needs to be modid/datapack + id
 
+# Resource Locations
+
+## EntityType (.json)
+Files that will be used by the server as template to give quests have to go in `resources/data/<modid>/npc/entity_type_list`.
 
 *Note: If you also have compound_tag_lists, be careful using both at same time. I do not recommend have a compound_tag_list to EntityType villager and entity_type_list also with villager type. It may cause bugs.
