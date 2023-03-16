@@ -57,4 +57,5 @@ Logic gate, each condition has their own gate, it can be AND & OR. AND means tha
 
 
 *Note: If there is multiple conditions, all conditions will add their own dialog_list and after check all conditions, npc will randomly choose between them all.
+
 *Note: If you also have compound_tag_lists, be careful using both at same time. I do not recommend have a compound_tag_list to EntityType villager and entity_type_list also with villager type. It may cause bugs.
