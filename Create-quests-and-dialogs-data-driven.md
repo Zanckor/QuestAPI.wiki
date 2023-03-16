@@ -1,4 +1,4 @@
-# Quest with template
+# Create quests and dialogs data driven
 
 Sicne you dont have a mod to add your own templates, you're just able to use QuestAPI templates (Or others if you have another mod dependient to QuestAPI)
 
