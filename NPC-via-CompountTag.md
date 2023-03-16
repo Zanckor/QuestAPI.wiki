@@ -56,6 +56,13 @@ NBT, also a list where you determine one or a few nbt conditions that need to ma
 Logic gate, each condition has their own gate, it can be AND & OR. AND means that, if there is multiple nbt in given condition, all needs to be true. On other way, OR means that only 1 of nbt conditions needs to be true to display a dialog.
 
 
+# Resource Locations
+
+## CompoundTag (.json)
+Files that will be used by the server as template to give quests have to go in `resources/data/<modid>/npc/compound_tag_list`.
+
+***
+
 *Note: If there is multiple conditions, all conditions will add their own dialog_list and after check all conditions, npc will randomly choose between them all.
 
 *Note: If you also have compound_tag_lists, be careful using both at same time. I do not recommend have a compound_tag_list to EntityType villager and entity_type_list also with villager type. It may cause bugs.
