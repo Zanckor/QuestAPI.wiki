@@ -1,7 +1,7 @@
 # Welcome to the QuestAPI wiki!
 ![](https://beeimg.com/images/v19484368184.png)
 
-QuestAPI is an API which helps modders and pack makers to easily create portable quests and dialogues between players and worlds.
+QuestAPI is an API which helps modders and modpack makers to easily create portable quests and dialogues between players and worlds.
 
 As a developer you don't need to worry about adding external files so users can access to your missions, you just need to add the files in your mod to automatically create itself in the player world.
 
