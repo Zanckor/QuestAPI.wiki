@@ -2,14 +2,12 @@ If you're a Modpack maker, or you want to create a new modpack using QuestAPI, w
 
 ***
 
-* Add quest
-
-***
-
-* Add dialogs
-
+* Add quest and dialogs
+* [Create quests and dialogs data driven](https://github.com/Zanckor/QuestAPI/wiki/Create-quests-and-dialogs-data-driven)
 ***
 
 * Add npc to display dialogs to players
+  * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
+  * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
 
 **Note: Your files are automatically renamed to datapack_folders_name + _ + id.**
