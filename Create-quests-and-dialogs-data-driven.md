@@ -5,6 +5,7 @@ Sicne you dont have a mod to add your own templates, you're just able to use Que
 The quest json structure is already explained in ["Create quest with template"](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template). Same to dialog json structure in [Create dialog](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog) so you just need to add your json to datapack folder.
 
 You need to keep next folder structure:
+
 ![image](https://user-images.githubusercontent.com/47495541/225716596-d822116b-6cd5-497a-8151-7eb4f42c5597.png)
 
 It needs to be located, like all datapacks, inside saves, in whatever world you wanna be loaded.
