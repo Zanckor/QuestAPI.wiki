@@ -26,7 +26,7 @@ JSON structure explained:
       ],
       "logic_gate": "OR",
       "dialog_list": [
-        "questapi_collect_items_dialog"
+        "questapi.collect_items_dialog"
       ]
     },
     {
@@ -38,7 +38,7 @@ JSON structure explained:
       ],
       "logic_gate": "OR",
       "dialog_list": [
-        "questapi_collect_items_dialog"
+        "questapi.collect_items_dialog"
       ]
     }
   ]
