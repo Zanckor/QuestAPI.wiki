@@ -10,4 +10,4 @@ If you're a Modpack maker, or you want to create a new modpack using QuestAPI, w
   * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
   * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
 
-**Note: Your files are automatically renamed to datapack_folders_name + _ + id.**
+**Note: Your files are automatically renamed to datapack_folders_name + . + id.**
