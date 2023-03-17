@@ -14,7 +14,7 @@ JSON structure explained:
     "minecraft:cat"
   ],
   "dialog_list": [
-    "questapi_collect_items_dialog"
+    "questapi.collect_items_dialog"
   ]
 }
 ```
