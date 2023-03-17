@@ -30,21 +30,21 @@ To use your screen to a specific dialog, you need to add your identifier, the fi
         "type": "QUEST",
         "global_id": "",
         "dialog_id": 0,
-        "quest_id": "questapi_collect_items",
+        "quest_id": "questapi.collect_items",
         "requirement_status": "NOT_OBTAINED"
       },
       "options": [
         {
           "text": "Sure, tell me what you need.",
           "type": "OPEN_DIALOG",
-          "global_id": "questapi_collect_items_dialog",
+          "global_id": "questapi.collect_items_dialog",
           "dialog": 1,
           "quest_id": ""
         },
         {
           "text": "No, sorry, I don\u0027t have time.",
           "type": "OPEN_DIALOG",
-          "global_id": "questapi_collect_items_dialog",
+          "global_id": "questapi.collect_items_dialog",
           "dialog": 2,
           "quest_id": ""
         }
