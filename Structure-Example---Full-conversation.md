@@ -1,15 +1,13 @@
 # Structure Example - Full conversation
 
-```{
+```
+{
   "dialog": [
     {
       "id": 0,
-      "dialogTitle": "D. 1 - Inicio",
       "dialogText": "Hello adventurer, I need help with a task, would you help me?",
       "requirements": {
         "type": "QUEST",
-        "global_id": "",
-        "dialog_id": null,
         "quest_id": "questapi.collect_items",
         "requirement_status": "NOT_OBTAINED"
       },
@@ -18,21 +16,18 @@
           "text": "Sure, tell me what you need.",
           "type": "OPEN_DIALOG",
           "global_id": "questapi.collect_items_dialog",
-          "dialog": 1,
-          "quest_id": ""
+          "dialog": 1
         },
         {
           "text": "No, sorry, I don\u0027t have time.",
           "type": "OPEN_DIALOG",
           "global_id": "questapi.collect_items_dialog",
-          "dialog": 2,
-          "quest_id": ""
+          "dialog": 2
         }
       ]
     },
     {
       "id": 1,
-      "dialogTitle": "D. 1 - Acceptar",
       "dialogText": "Thanks, I need 2 gold and 1 iron ingots.",
       "requirements": {
       },
@@ -40,7 +35,6 @@
         {
           "text": "I\u0027ll start right now.",
           "type": "ADD_QUEST",
-          "global_id": "",
           "dialog": null,
           "quest_id": "questapi.collect_items"
         }
@@ -48,29 +42,22 @@
     },
     {
       "id": 2,
-      "dialogTitle": "D. 2 - Rechazar",
       "dialogText": "I see, it doesn\u0027t matter, if you change your mind I\u0027ll stay here.",
       "requirements": {
       },
       "options": [
         {
           "text": "Okay...",
-          "type": "CLOSE_DIALOG",
-          "global_id": "",
-          "dialog": null,
-          "quest_id": ""
+          "type": "CLOSE_DIALOG"
         }
       ]
     },
     {
       "id": 3,
-      "dialogTitle": "D. 2.1 - Tras Rechazar",
       "dialogText": "Hello, I see you\u0027re back, have you changed your mind?",
       "requirements": {
         "type": "DIALOG",
-        "global_id": "",
         "dialog_id": 2,
-          "quest_id": "",
         "requirement_status": "READ"
       },
       "options": [
@@ -78,61 +65,46 @@
           "text": "Sure, tell me what you need.",
           "type": "OPEN_DIALOG",
           "global_id": "questapi.collect_items_dialog",
-          "dialog": 1,
-          "quest_id": ""
+          "dialog": 1
         },
         {
           "text": "No, sorry, I don\u0027t have time.",
           "type": "OPEN_DIALOG",
           "global_id": "questapi.collect_items_dialog",
-          "dialog": 2,
-          "quest_id": ""
+          "dialog": 2
         }
       ]
     },
     {
       "id": 4,
-      "dialogTitle": "D. 3 - Intermedio",
       "dialogText": "Hello traveler, how are you doing on the quest?",
       "requirements": {
         "type": "QUEST",
-        "global_id": "",
-        "dialog_id": null,
         "quest_id": "questapi.collect_items",
         "requirement_status": "IN_PROGRESS"
       },
       "options": [
         {
           "text": "Okay, almost there.",
-          "type": "CLOSE_DIALOG",
-          "global_id": "",
-          "dialog": null,
-          "quest_id": ""
+          "type": "CLOSE_DIALOG"
         }
       ]
     },
     {
       "id": 5,
-      "dialogTitle": "D. 4 - Finalizar",
       "dialogText": "Thank you very much for helping me traveler.",
       "requirements": {
         "type": "QUEST",
-        "global_id": "",
-        "dialog_id": null,
         "quest_id": "questapi.collect_items",
         "requirement_status": "COMPLETED"
       },
       "options": [
         {
           "text": "No problem.",
-          "type": "CLOSE_DIALOG",
-          "global_id": "",
-          "dialog": null,
-          "quest_id": ""
+          "type": "CLOSE_DIALOG"
         }
       ]
     }
-  ],
-  "identifier": "questapi"
+  ]
 }
 ```
