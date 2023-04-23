@@ -59,6 +59,12 @@ ADD_QUEST Type:
 
 ## Examples for each Requirement and Option
 
+[Requirement Examples](https://github.com/Zanckor/QuestAPI/wiki/Requirement-Examples)
+
+[Requirement Examples](https://github.com/Zanckor/QuestAPI/wiki/Option-Examples)
+
+***
+
 # Resource Locations
 
 ## Dialog (.json)
