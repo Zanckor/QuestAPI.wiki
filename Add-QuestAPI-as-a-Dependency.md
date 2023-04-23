@@ -21,8 +21,8 @@ dependencies {
 ```
 
 You need to change "version" to whatever version you wanna add.
-F.e.
-```  implementation fg.deobf('net.zanckor.questapi:QuestAPI:1.3.0-1.19') ```
+
+F.e. ```  implementation fg.deobf('net.zanckor.questapi:QuestAPI:1.3.0-1.19') ```
 
 
 How can I check what version I need to put?
