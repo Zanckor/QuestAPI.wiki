@@ -34,3 +34,12 @@ Go to CurseForge or Modrinth and check jar's name.
 ### Modrinth
 ![image](https://user-images.githubusercontent.com/47495541/233852481-adbf84bc-29d7-46f8-b3df-9d0fb28c0b5d.png)
 
+***
+
+## How to solve common problems
+
+If your console is returning an obf problem, re-run build.gradle with this implementation ```implementation 'net.zanckor.questapi:QuestAPI:1.3.0-1.19'```
+
+If you fail to initialize MinecraftForge api, go to your user profile and delete folders ".m2" and ".gradle"
+ 
+![image](https://user-images.githubusercontent.com/47495541/234285009-f6c029bf-c02a-4638-87db-6da74f60bc7b.png)
