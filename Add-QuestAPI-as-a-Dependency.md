@@ -16,7 +16,7 @@ repositories {
 
 ```
 dependencies {
-  implementation fg.deobf('net.zanckor.questapi:QuestAPI:version')
+  implementation fg.deobf('dev.zanckor.questapi:QuestAPI:version')
 }
 ```
 
