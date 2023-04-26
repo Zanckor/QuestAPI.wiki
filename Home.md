@@ -16,7 +16,7 @@ As a developer you don't need to worry about adding external files so users can 
 * Add quest and dialogues with pre-made templates
   * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
   * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
-  * [Registry template files](https://github.com/Zanckor/QuestAPI/wiki/Register-Quest)
+  * [Registry template files](https://github.com/Zanckor/QuestAPI/wiki/Register-File-Templates)
 
 **Note: Your dialogs and quests are automatically renamed to modid + . + id.**
 ***
