@@ -85,4 +85,4 @@ Since you want to create a quest based on a created template, you just need to a
 Quest files that will be used by the server as template to give quests have to go in `resources/data/<modid>/quest`.
 
 # Registry json files
-  * [Registry template files](https://github.com/Zanckor/QuestAPI/wiki/Register-Quest)
+  * [Registry template files](https://github.com/Zanckor/QuestAPI/wiki/Register-File-Templates)
