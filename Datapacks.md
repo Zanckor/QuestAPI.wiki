@@ -9,5 +9,3 @@ If you're a Modpack maker, or you want to create a new modpack using QuestAPI, w
 * Add npc to display dialogs to players
   * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
   * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
-
-**Note: Your files are automatically renamed to datapack_folders_name + . + id.**
