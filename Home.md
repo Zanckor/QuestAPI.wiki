@@ -18,6 +18,8 @@ As a developer you don't need to worry about adding external files so users can 
   * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
   * [Registry template files](https://github.com/Zanckor/QuestAPI/wiki/Register-File-Templates)
 
+**Note: If your reward, requirement or goal needs additional data like NBt, you can use [additional fields](https://github.com/Zanckor/QuestAPI/wiki/AdditionalFields)**
+
 **Note: Your dialogs and quests are automatically renamed to modid + . + id.**
 ***
 * Create custom handlers
