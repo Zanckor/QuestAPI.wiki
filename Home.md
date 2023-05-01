@@ -16,7 +16,7 @@ As a developer you don't need to worry about adding external files so users can 
 * Add quest and dialogues with pre-made templates
   * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
   * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
-  * [Registry files](https://github.com/Zanckor/QuestAPI/wiki/Register-File-Templates)
+  * [Register files](https://github.com/Zanckor/QuestAPI/wiki/Register-File-Templates)
 
 **Note: If your reward, requirement or goal needs additional data like NBT, you can use [additional fields](https://github.com/Zanckor/QuestAPI/wiki/AdditionalFields)**
 
