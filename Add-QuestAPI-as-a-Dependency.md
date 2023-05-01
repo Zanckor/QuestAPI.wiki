@@ -1,5 +1,5 @@
 ## If you want to add QuestAPI as a Dependency to use inside your mod there is an example:
-
+[Video Tutorial](https://www.youtube.com/watch?v=S1Sj5oQHDSs)
 
 ### Step 1. Enable the retrieval of Cloudsmith hosted packages via Gradle
 Add this piece of code wherever inside your build.gradle:
@@ -40,3 +40,4 @@ Go to CurseForge or Modrinth and check jar's name.
 If you fail to initialize MinecraftForge api, go to your user profile and delete folders ".m2" and ".gradle"
  
 ![image](https://user-images.githubusercontent.com/47495541/234285009-f6c029bf-c02a-4638-87db-6da74f60bc7b.png)
+
