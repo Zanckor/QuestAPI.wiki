@@ -21,12 +21,24 @@ In this example, It's sent a Packet to player to his close current screen.
 
 ***
 
-After that, you need to register your DialogOption Type with your own Enum:
+After that, you need to create your custom EnumClass implementing IEnumDialogOption
 
 ```JAVA
-    public static void initialize() {
-        TemplateRegistry.registerDialogTemplate(EnumOptionType.OPEN_DIALOG, new OpenDialogHandler());
+public enum EnumDialogOption implements IEnumDialogOption {
+    YOUR_OPTION_ENUM(new YourOptionClass());
+
+    AbstractDialogOption dialogOption;
+
+    EnumDialogOption(AbstractDialogOption abstractDialogOption) {
+        dialogOption = abstractDialogOption;
+        registerEnumDialogOption(this.getClass());
     }
+
+    @Override
+    public AbstractDialogOption getDialogOption() {
+        return dialogOption;
+    }
+}
 ```
 
 ***
