@@ -42,4 +42,8 @@ As a developer you don't need to worry about adding external files so users can 
   * [Dialog Screen](https://github.com/Zanckor/QuestAPI/wiki/Dialog-Screen-registry)
   * [QuestLog/QuestTracked](https://github.com/Zanckor/QuestAPI/wiki/QuestTracked-Log-Screen-registry)
 
+***
+
+* [Add translatable components](https://github.com/Zanckor/QuestAPI/wiki/Translatable-Strings)
+
 Note: If you think that something can be improved, find any bug, or wanna point something not very intuitive you can DM me on Discord (Zanckor#6989)
