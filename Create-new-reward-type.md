@@ -24,12 +24,24 @@ In this example, when player completes a quest, automatically earns the specifie
 
 ***
 
-After that, you need to register your RewardType with your own Enum:
+After that, you need to create your custom EnumClass implementing IEnumQuestReward.
 
 ```JAVA
-    public static void initialize() {
-        TemplateRegistry.registerReward(EnumQuestReward.ITEM, new ItemReward());
+public enum EnumQuestReward implements IEnumQuestReward {
+    YOUR_REWARD_ENUM(new YourRewardClass());
+
+    AbstractReward reward;
+
+    EnumQuestReward(AbstractReward reward) {
+        this.reward = reward;
+        registerEnumReward(this.getClass());
     }
+
+    @Override
+    public AbstractReward getReward() {
+        return reward;
+    }
+}
 ```
 
 ***
