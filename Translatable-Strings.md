@@ -4,7 +4,7 @@
 If you want to add translatable components to your quests or dialogs:
 
 ## For Quest Titles
-Move to your quest.json and replace ```"title": "Your Title"``` with ```"title": "quest_name.modid.identifier"```
+Move to your quest.json and replace ```"title": "Your Title"``` with ```"title": "quest_name.modid.identifier"```  
 _F.e: ```"title": "quest_name.questapi.collect_items"```_
 
 Then, inside your lang.json make your translatable component:
