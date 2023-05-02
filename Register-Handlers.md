@@ -5,19 +5,22 @@ Inside your MAIN constructor. you need to call the registries:
 
 ```JAVA
 public MainConstructor(){
-    Arrays.stream(YourEnumClass.values()).forEach(QuestTemplateRegistry::registerX);
+        QuestTemplateRegistry.registerX(YourEnumClass.ENUM);
 }
 ```
 
-You need to replacce YourEnumClass with your class, and registerX depending what are you trying to register:
+You need to replace YourEnumClass with your class and your ENUM, and registerX depending what are you trying to register:
 
-GoalType - registerQuest
-TargetType - registerTargetType
-QuestReward - registerReward
-QuestRequirement - registerQuestRequirement
-DialogRequirement - registerDialogRequirement
-DialogOption - registerDialogOption
+* GoalType - registerQuest
+* TargetType - registerTargetType
+* QuestReward - registerReward
+* QuestRequirement - registerQuestRequirement
+* DialogRequirement - registerDialogRequirement
+* DialogOption - registerDialogOption
 
+***
+
+You can also make an Arrays.stream instead of calling ENUM per ENUM
 F.e:
 
 ```JAVA
@@ -32,15 +35,5 @@ F.e:
         Arrays.stream(EnumQuestRequirement.values()).forEach(QuestTemplateRegistry::registerQuestRequirement);
         Arrays.stream(EnumDialogReq.values()).forEach(QuestTemplateRegistry::registerDialogRequirement);
         Arrays.stream(EnumDialogOption.values()).forEach(QuestTemplateRegistry::registerDialogOption);
-    }
-```
-
-***
-
-If you only want to register a single ENUM you can do this:
-
-```JAVA
-    public ModExample() {
-        QuestTemplateRegistry.registerQuest(YourEnumType.ENUM);
     }
 ```
