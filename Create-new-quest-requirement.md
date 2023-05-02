@@ -24,12 +24,25 @@ If you need to create a requirement type, like conditionals, capability requirem
 
 ***
 
-After that, you need to register your QuestRequirement with your own Enum:
+After that, you need to create your custom EnumClass implementing IEnumQuestRequirement:
 
 ```JAVA
-    public static void initialize() {
-        TemplateRegistry.registerQuestRequirement(EnumQuestRequirement.XP, new XpRequirement());
+public enum EnumQuestRequirement implements IEnumQuestRequirement {
+    YOUR_REQUIREMENT_ENUM(new YourRequirementClass());
+
+    AbstractQuestRequirement questRequirement;
+
+    EnumQuestRequirement(AbstractQuestRequirement abstractQuestRequirement) {
+        questRequirement = abstractQuestRequirement;
+        registerEnumQuestReq(this.getClass());
     }
+
+    @Override
+    public AbstractQuestRequirement getRequirement() {
+        return questRequirement;
+    }
+}
+
 ```
 
 ***
