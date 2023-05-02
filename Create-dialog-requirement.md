@@ -45,12 +45,25 @@ In this example, when player wants to change dialog with DialogOptions its check
 
 ***
 
-After that, you need to register your DialogRequirement with your own Enum:
+After that, you need to create your custom EnumClass implementing IEnumDialogReq
 
 ```JAVA
-    public static void initialize() {
-        TemplateRegistry.registerDialogRequirement(EnumRequirementType.DIALOG, new DialogRequirementHandler());
+public enum EnumDialogReq implements IEnumDialogReq {
+    YOUR_REQUIREMENT_ENUM(new YourRequirementClass());
+
+
+    AbstractDialogRequirement dialogRequirement;
+    EnumDialogReq(AbstractDialogRequirement abstractDialogRequirement) {
+        dialogRequirement = abstractDialogRequirement;
+        registerEnumDialogReq(this.getClass());
     }
+
+    @Override
+    public AbstractDialogRequirement getDialogRequirement() {
+        return dialogRequirement;
+    }
+}
+
 ```
 
 ***
