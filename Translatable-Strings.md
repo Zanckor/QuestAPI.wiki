@@ -4,13 +4,14 @@
 If you want to add translatable components to your quests or dialogs:
 
 ## For Quest Titles
-Move to your quest.json and replace ```"title": "Your Title"``` with ```"title": "quest_name.modid.identifier"```  
-_F.e: ```"title": "quest_name.questapi.collect_items"```_
+Move to your quest.json and replace ```"title": "Your Title"``` with ```"title": "quest_name.modid.identifier"```    
+
+![image](https://user-images.githubusercontent.com/47495541/235907665-855a759f-6cd3-40de-acf8-1468ed49ff02.png)
 
 Then, inside your lang.json make your translatable component:
 
-```"quest_name.modid.identifier": "Your title in whatever language you want"``` 
-_F.e: ```"quest_name.questapi.collect_items": "Collect Items"```_
+```"quest_name.modid.identifier": "Your title in whatever language you want"```   
+![image](https://user-images.githubusercontent.com/47495541/235907570-3cf96212-580b-455f-96aa-ad6ae9c75676.png)
 
 ## For Goal Type
 Used to render a specific text in QuestTracked screen or QuestLog like:  
@@ -18,4 +19,15 @@ Used to render a specific text in QuestTracked screen or QuestLog like:
 
 
 Move to your lang.json and put:  
-```"quest_type.modid.translatable_name": "Your goal type name"``` F.e: _```"quest_type.questapi.interact_entity": "Interact with entity"```_
+```"quest_type.modid.translatable_name": "Your goal type name"```  
+
+![image](https://user-images.githubusercontent.com/47495541/235907793-82978a2a-3a3c-46f2-ade4-9b6d22f533fb.png)
+
+
+## For Dialog Text
+Inside your dialog.json, go to "dialogText" field and use replace it with:
+```"dialogText": "dialog_text.file_name.identifier"```
+
+![image](https://user-images.githubusercontent.com/47495541/235910771-60f57a98-e1e1-4b4c-afb3-d06fc907c1b2.png)
+
+Then, just go to your lang.json and translate it.
