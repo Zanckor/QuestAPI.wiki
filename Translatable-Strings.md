@@ -1,6 +1,3 @@
-# WARNING - This feature is WIP
-
-
 If you want to add translatable components to your quests or dialogs:
 
 ## For Quest Titles
@@ -30,12 +27,11 @@ Inside your dialog.json, go to "dialogText" field and use replace it with:
 
 ![image](https://user-images.githubusercontent.com/47495541/235910771-60f57a98-e1e1-4b4c-afb3-d06fc907c1b2.png)
 
-Then, just go to your lang.json and translate it.
-
-![image](https://user-images.githubusercontent.com/47495541/235912026-6405dca0-f0eb-4b83-89fc-70e5646d3d36.png)
-
 Also, you can make translatable components for your dialog options, just replacing it by:
 ```"text": "dialog_text.modid.file_name.identifier.X"```
 
-![image](https://user-images.githubusercontent.com/47495541/235930862-d622441d-1abf-41ba-af96-464893a87956.png)
+![image](https://user-images.githubusercontent.com/47495541/235938565-f6153fca-7a57-4fa3-895b-63daa8855e84.png)
 
+Then, just go to your lang.json and translate it.
+
+![image](https://user-images.githubusercontent.com/47495541/235938170-865c8735-57a1-4657-b39c-bec91113ff16.png)
