@@ -31,3 +31,5 @@ Inside your dialog.json, go to "dialogText" field and use replace it with:
 ![image](https://user-images.githubusercontent.com/47495541/235910771-60f57a98-e1e1-4b4c-afb3-d06fc907c1b2.png)
 
 Then, just go to your lang.json and translate it.
+
+![image](https://user-images.githubusercontent.com/47495541/235912026-6405dca0-f0eb-4b83-89fc-70e5646d3d36.png)
