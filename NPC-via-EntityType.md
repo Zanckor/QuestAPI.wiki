@@ -21,7 +21,9 @@ JSON structure explained:
 
 Entity type is a list of EntityTypes that, when interacted by player, displays randomly one dialog from dialog_list.
 
-Dialog list, also a list, but determines what dialogs cna be displayed. Note that it needs to be final string, not just id, it needs to be modid/datapack + id
+Dialog list, also a list, but determines what dialogs can be displayed. Note that it needs to be final string, not just id, it needs to be modid/datapack + id
+
+id needs to be exactly the same as file_name
 
 # Resource Locations
 
