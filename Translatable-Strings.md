@@ -28,7 +28,7 @@ Inside your dialog.json, go to "dialogText" field and use replace it with:
 ![image](https://user-images.githubusercontent.com/47495541/235910771-60f57a98-e1e1-4b4c-afb3-d06fc907c1b2.png)
 
 Also, you can make translatable components for your dialog options, just replacing it by:
-```"text": "dialog_text.modid.file_name.identifier.X"```
+```"text": "dialog_text.modid.file_name.X.Y"```
 
 ![image](https://user-images.githubusercontent.com/47495541/235938565-f6153fca-7a57-4fa3-895b-63daa8855e84.png)
 
