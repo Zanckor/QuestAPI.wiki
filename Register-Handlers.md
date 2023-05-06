@@ -25,15 +25,23 @@ F.e:
 
 ```JAVA
     public ModExample() {
-        //Since GoalType enums also contains TargetType, it is done on other way.
-        Arrays.stream(EnumGoalType.values()).forEach(enumGoalType -> {
-            QuestTemplateRegistry.registerQuest(enumGoalType);
-            QuestTemplateRegistry.registerTargetType(enumGoalType);
-        });
-        
-        Arrays.stream(EnumQuestReward.values()).forEach(QuestTemplateRegistry::registerReward);
-        Arrays.stream(EnumQuestRequirement.values()).forEach(QuestTemplateRegistry::registerQuestRequirement);
-        Arrays.stream(EnumDialogReq.values()).forEach(QuestTemplateRegistry::registerDialogRequirement);
-        Arrays.stream(EnumDialogOption.values()).forEach(QuestTemplateRegistry::registerDialogOption);
+        LoadQuest.registerQuest(e.getServer(), QuestApiMain.MOD_ID);
+        LoadDialog.registerDialog(e.getServer(), QuestApiMain.MOD_ID);
+        LoadDialogList.registerNPCDialogList(e.getServer(), QuestApiMain.MOD_ID);
+        LoadTagDialogList.registerNPCTagDialogList(e.getServer(), QuestApiMain.MOD_ID);
+    }
+
+    @Mod.EventBusSubscriber(modid = MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+    public static class ClientModExample {
+
+        @SubscribeEvent
+        public static void registerEnumValues(PlayerEvent.PlayerLoggedInEvent e){
+            if(e.getEntity().equals(Minecraft.getInstance().player)){
+                Arrays.stream(EnumGoalType.values()).forEach(QuestTemplateRegistry::registerTargetType);
+            }
+        }
     }
 ```
+
+
+**Note: RegisterTargetType needs to be inside Dist.CLIENT
