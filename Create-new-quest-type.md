@@ -89,19 +89,16 @@ renderTarget is used for render the target in Screens. F.e. Iron Ingot 0/1 (Ingo
 ***
 
 
-After that, you need to create your custom EnumClass implementing IEnumQuestGoal, and register your GoalType + TargetType:
+After that, you need to create your custom EnumClass implementing IEnumQuestGoal, and inside create another EnumTargetType implementing IEnumTargetType, to register your GoalType + TargetType:
 
 ```JAVA
 public enum YourEnumGoalType implements IEnumQuestGoal{
-   YOUR_ENUM_GOAL_TYPE(new YourCustomGoalHandler(), new YourCustomTargetType());
+   YOUR_ENUM_GOAL_TYPE(new YourCustomGoalHandler());
+
 
     AbstractGoal goal;
-    AbstractTargetType targetType;
-
-    EnumGoalType(AbstractGoal abstractGoal, AbstractTargetType targetType) {
+    EnumGoalType(AbstractGoal abstractGoal) {
         this.goal = abstractGoal;
-        this.targetType = targetType;
-
         registerEnumGoal(this.getClass());
     }
 
@@ -110,13 +107,37 @@ public enum YourEnumGoalType implements IEnumQuestGoal{
         return goal;
     }
 
-    @Override
-    public AbstractTargetType getTargetType() {
-        return targetType;
+
+    public enum EnumTargetType implements IEnumTargetType{
+        TARGET_TYPE_YOUR_ENUM_GOAL_TYPE(new YourTargetTypeClass());
+
+        AbstractTargetType targetType;
+        EnumTargetType(AbstractTargetType targetType) {
+            this.targetType = targetType;
+            registerTargetType(this.getClass());
+        }
+
+        @Override
+        public AbstractTargetType getTargetType() {
+            return targetType;
+        }
     }
 }
 ```
 
+**Note: TargetType enums needs to be TARGET_TYPE_ + GoalTypeEnum
+
 ***
 
-Next of that, you need to put your enum value from `YourEnumClass.QUEST_TYPE` on "quest_type", inside of your quest.json.
+Now you can use your own GoalType inside your quests.
+Just create a .json and inside goals - type, put your ENUM:
+
+```
+  "goals": [
+    {
+      "type": "YOUR_ENUM",
+      "target": "X",
+      "amount": X
+    }
+  ]
+```
