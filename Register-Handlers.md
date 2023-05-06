@@ -35,10 +35,8 @@ F.e:
     public static class ClientModExample {
 
         @SubscribeEvent
-        public static void registerEnumValues(PlayerEvent.PlayerLoggedInEvent e){
-            if(e.getEntity().equals(Minecraft.getInstance().player)){
-                Arrays.stream(EnumGoalType.values()).forEach(QuestTemplateRegistry::registerTargetType);
-            }
+        public static void registerTargetTypeEnum(FMLClientSetupEvent e) {
+            Arrays.stream(EnumGoalType.EnumTargetType.values()).forEach(QuestTemplateRegistry::registerTargetType);
         }
     }
 ```
