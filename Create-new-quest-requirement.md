@@ -5,17 +5,16 @@ If you need to create a requirement type, like conditionals, capability requirem
 ## XP Requirement Handler Example
 
 ```JAVA    @Override
-    public boolean handler(Player player, ServerQuest serverQuest) throws IOException {
-        boolean minReqs = player.experienceLevel >= serverQuest.getRequirements_min();
-        boolean maxReqs = player.experienceLevel <= serverQuest.getRequirements_max();
+    public boolean handler(Player player, ServerQuest serverQuest, int requirementIndex) throws IOException {
+        ServerRequirement requirement = serverQuest.getRequirements().get(requirementIndex);
+        if (player.experienceLevel < 0) player.experienceLevel = 0;
 
-        boolean hasReqs = minReqs && maxReqs;
+        boolean hasReqs = player.experienceLevel >= requirement.getRequirements_min() && player.experienceLevel <= requirement.getRequirements_max();
 
-
-        if(!hasReqs){
+        if (!hasReqs) {
             player.sendSystemMessage(Component.literal("Player " + player.getScoreboardName() + " doesn't have the requirements to access to this quest"));
-            player.sendSystemMessage(Component.literal("Minimum: " + serverQuest.getRequirements_min()));
-            player.sendSystemMessage(Component.literal("Maximum: " + serverQuest.getRequirements_max()));
+            player.sendSystemMessage(Component.literal("Minimum: " + requirement.getRequirements_min()));
+            player.sendSystemMessage(Component.literal("Maximum: " + requirement.getRequirements_max()));
         }
 
         return hasReqs;
