@@ -4,36 +4,33 @@ Similar to [quest requirement](https://github.com/Zanckor/QuestAPI/wiki/Create-n
 
 ## Dialog Read Requirement Handler Example
 
-```JAVA
-    @Override
-    public boolean handler(Player player, ServerDialog dialog, int option_id) throws IOException {
-        String requirement = dialog.getDialog().get(option_id).getRequirements().getType();
+```JAVA    @Override
+    public boolean handler(Player player, NPCConversation dialog, int option_id, Entity npc) throws IOException {
+        NPCDialog.DialogRequirement requirement = dialog.getDialog().get(option_id).getServerRequirements();
+        String requirementType = requirement.getType();
+        if (!(requirementType.equals(EnumDialogReq.DIALOG.toString()))) return false;
 
-        if (requirement.equals(EnumRequirementType.DIALOG.toString())) {
-            EnumRequirementStatusType requirementStatus = EnumRequirementStatusType.valueOf(dialog.getDialog().get(option_id).getRequirements().getRequirement_status());
-            int dialog_requirement = dialog.getDialog().get(option_id).getRequirements().getDialogId();
+        EnumDialogReqStatus requirementStatus = EnumDialogReqStatus.valueOf(requirement.getRequirement_status());
+        int dialog_requirement = requirement.getDialogId();
 
-            switch (requirementStatus) {
-
-                case READ -> {
-                    if (MCUtil.isReadDialog(player, dialog_requirement)) {
-                        displayDialog(player, option_id, dialog);
-                        return true;
-                    }
+        switch (requirementStatus) {
+            case READ -> {
+                if (MCUtil.isReadDialog(player, dialog_requirement)) {
+                    displayDialog(player, option_id, dialog, npc);
+                    return true;
                 }
+            }
 
-                case NOT_READ -> {
-                    if (!MCUtil.isReadDialog(player, option_id)) {
-                        displayDialog(player, option_id, dialog);
-                        return true;
-                    }
+            case NOT_READ -> {
+                if (!MCUtil.isReadDialog(player, option_id)) {
+                    displayDialog(player, option_id, dialog, npc);
+                    return true;
                 }
             }
         }
 
         return false;
     }
-
 
     private void displayDialog(Player player, int dialog_id, ServerDialog dialog) throws IOException {
         LocateHash.currentDialog.put(player, dialog_id);
