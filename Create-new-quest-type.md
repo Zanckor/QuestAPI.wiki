@@ -8,28 +8,37 @@ After that you just need to add an handler method (Implementation of AbstractQue
  
 ## Kill Handler Example
 
-```JAVA
-public class KillHandler extends AbstractQuest {
+```JAVApublic class KillGoal extends AbstractGoal {
+    public void handler(ServerPlayer player, Entity entity, Gson gson, File file, UserQuest userQuest, int indexGoal, Enum questType) throws IOException {
+        userQuest = (UserQuest) GsonManager.getJsonClass(file, UserQuest.class);
+        UserGoal questGoal = userQuest.getQuestGoals().get(indexGoal);
 
-    public void handler(Player player, Gson gson, File file, ClientQuestBase playerQuest) throws IOException {
+        //Checks if killed entity equals to target and if it is, checks if current progress is more than target amount
+        if (questGoal.getCurrentAmount() >= questGoal.getAmount() || !(questGoal.getTarget().equals(EntityType.getKey(entity.getType()).toString())))
+            return;
 
-        for (int targetIndex = 0; targetIndex < playerQuest.getQuest_target().size(); targetIndex++) {
-            ClientQuestBase killPlayerQuest = MCUtil.getJsonClientQuest(file);
+        questGoal.incrementCurrentAmount(1);
+        GsonManager.writeJson(file, userQuest);
 
-            if (killPlayerQuest.getTarget_current_quantity().get(targetIndex) >= killPlayerQuest.getTarget_quantity().get(targetIndex) || !(killPlayerQuest.getQuest_target().get(targetIndex).equals(player.getLastHurtMob().getType().getDescriptionId()))) {
-                continue;
-            }
+        userQuest = (UserQuest) GsonManager.getJsonClass(file, UserQuest.class);
+        super.handler(player, entity, gson, file, userQuest, indexGoal, questType);
+    }
 
-            FileWriter killWriter = new FileWriter(file);
-            gson.toJson(killPlayerQuest.incrementProgress(killPlayerQuest, targetIndex), killWriter);
-            killWriter.flush();
-            killWriter.close();
-        }
+    @Override
+    public void enhancedCompleteQuest(ServerPlayer player, File file, UserGoal userGoal) {
 
-        SendQuestPacket.TO_CLIENT(player, new QuestTracked(MCUtil.getJsonClientQuest(file)));
-        CompleteQuest.completeQuest(player, gson, file);
+    }
+
+    @Override
+    public void updateData(ServerPlayer player, File file) throws IOException {
+    }
+
+    @Override
+    public Enum getGoalType() {
+        return KILL;
     }
 }
+
 ```
 
 In this example, I check every target on target list, and if last killed mob by player equals to target, I increment by 1 current target quantity.
@@ -49,10 +58,8 @@ Example from EntityTargetType:
 ```JAVA
     @Override
     public MutableComponent handler(String resourceLocationString, UserGoal goal, Player player, ChatFormatting chatFormatting, ChatFormatting chatFormatting1) {
-        //Get translationKey f.e. entity.minecraft.cow
         EntityType<?> translationKey = ForgeRegistries.ENTITY_TYPES.getValue(new ResourceLocation(resourceLocationString));
 
-        //Creates a new MutableComponent of translated Key (Cow) + Current amount (Whatever quantity have player done) + Amount (Quantity needed to complete quest)
         return MCUtilClient.formatString(properNoun(I18n.get(translationKey.getDescriptionId())), " " + goal.getCurrentAmount() + "/" + goal.getAmount(),
                 chatFormatting, chatFormatting1);
     }
@@ -94,7 +101,6 @@ After that, you need to create your custom EnumClass implementing IEnumQuestGoal
 ```JAVA
 public enum YourEnumGoalType implements IEnumQuestGoal{
    YOUR_ENUM_GOAL_TYPE(new YourCustomGoalHandler());
-
 
     AbstractGoal goal;
     EnumGoalType(AbstractGoal abstractGoal) {
