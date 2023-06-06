@@ -8,12 +8,12 @@ Create a new class that extends AbstractDialogOption, then on your class add an 
 
 ```JAVA
     @Override
-    public void handler(Player player, ServerDialog dialog, int option_id) throws IOException {
+    public void handler(Player player, NPCConversation dialog, int option_id, Entity npc) throws IOException {
         int currentDialog = LocateHash.currentDialog.get(player);
-        ServerDialog.DialogOption option = dialog.getDialog().get(currentDialog).getOptions().get(option_id);
+        NPCDialog.DialogOption option = dialog.getDialog().get(currentDialog).getOptions().get(option_id);
 
-        if (option.getType().equals(EnumOptionType.CLOSE_DIALOG.toString())) {
-            SendQuestPacket.TO_CLIENT(player, new CloseDialog());
+        if (option.getType().equals(EnumDialogOption.CLOSE_DIALOG.toString())) {
+            SendQuestPacket.TO_CLIENT(player, new dev.zanckor.mod.common.network.message.dialogoption.CloseDialog());
         }
     }
 ```
