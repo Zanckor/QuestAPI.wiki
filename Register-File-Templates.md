@@ -1,3 +1,6 @@
+# ONLY FOR MOD MAKERS
+
+
 In order to make your .json files usable you need to register them.
 
 ***
