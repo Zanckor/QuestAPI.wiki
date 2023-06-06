@@ -21,6 +21,8 @@ Since you want to create a quest based on a created template, you just need to a
 >  - KILL
 >  - MOVE_TO
 >  - COLLECT
+>  - COLLECT_WITH_NBT
+>  - XP
 
 * **Target**: Minecraft tag determining what is the quest target. F.e: minecraft:iron_ingot
 * **Amount**: Quantity of target to complete your quest.
