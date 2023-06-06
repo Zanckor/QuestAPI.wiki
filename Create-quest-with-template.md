@@ -43,8 +43,8 @@ Since you want to create a quest based on a created template, you just need to a
 ***
 ## Structure example: 
 ```{
-  "id": "collect_items",
-  "title": "Collect items",
+  "id": "example_quest",
+  "title": "quest_name.questapi.example_quest",
   "hasTimeLimit": false,
   "timeLimitInSeconds": 0,
   "goals": [
@@ -54,12 +54,31 @@ Since you want to create a quest based on a created template, you just need to a
       "amount": 1
     },
     {
-      "type": "COLLECT",
-      "target": "minecraft:gold_ingot",
+      "type": "COLLECT_WITH_NBT",
+      "target": "minecraft:iron_ingot",
+      "amount": 1,
+      "additionalClassData": {
+        "display": "Iron"
+      }
+    },
+    {
+      "type": "MOVE_TO",
+      "target": "0 / 0 / 0",
+      "amount": 1,
+      "additionalListData": [0, 0, 0]
+    },
+    {
+      "type": "XP",
+      "target": "",
       "amount": 1
     },
     {
       "type": "KILL",
+      "target": "minecraft:pig",
+      "amount": 1
+    },
+    {
+      "type": "INTERACT_ENTITY",
       "target": "minecraft:pig",
       "amount": 1
     }
