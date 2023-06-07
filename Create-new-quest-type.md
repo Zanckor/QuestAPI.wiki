@@ -8,7 +8,8 @@ After that you just need to add an handler method (Implementation of AbstractQue
  
 ## Kill Handler Example
 
-```JAVApublic class KillGoal extends AbstractGoal {
+```JAVA
+public class KillGoal extends AbstractGoal {
     public void handler(ServerPlayer player, Entity entity, Gson gson, File file, UserQuest userQuest, int indexGoal, Enum questType) throws IOException {
         userQuest = (UserQuest) GsonManager.getJsonClass(file, UserQuest.class);
         UserGoal questGoal = userQuest.getQuestGoals().get(indexGoal);
