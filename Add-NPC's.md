@@ -22,7 +22,7 @@ public class NPCEntity extends Cat {
     public InteractionResult mobInteract(Player player, InteractionHand interactionHand) {
         if (!player.level.isClientSide && interactionHand.equals(InteractionHand.MAIN_HAND)) {
             try {
-                StartDialog.loadDialog(player, dialogID);
+                StartDialog.loadDialog(player, dialogID, this);
             } catch (IOException e) {
                 throw new RuntimeException(e);
             }
