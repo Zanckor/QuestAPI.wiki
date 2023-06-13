@@ -6,7 +6,7 @@ If you want a way to player read dialogs with NPC's I will make a registry entit
 ```JAVA
 public class NPCEntity extends Cat {
 
-
+    //MODID + _ + QuestID
     private String dialogID = "questapi_collect_items_dialog";
 
     public NPCEntity(EntityType<? extends Cat> entityType, Level level) {
