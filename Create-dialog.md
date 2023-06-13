@@ -68,7 +68,7 @@ ADD_QUEST Type:
 # Resource Locations
 
 ## Dialog (.json)
-Quest files that will be used by the server as template to give quests have to go in `resources/data/<modid>/dialog`.
+Dialog files that will display player the text and options are located in `resources/data/<modid>/dialog`.
 
 # Registry json files
   * [Registry template files](https://github.com/Zanckor/QuestAPI/wiki/Register-File-Templates)
