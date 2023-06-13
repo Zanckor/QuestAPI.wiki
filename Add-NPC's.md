@@ -20,6 +20,7 @@ public class NPCEntity extends Cat {
 
     @Override
     public InteractionResult mobInteract(Player player, InteractionHand interactionHand) {
+        //NEEDS TO BE SERVER SIDE
         if (!player.level.isClientSide && interactionHand.equals(InteractionHand.MAIN_HAND)) {
             try {
                 StartDialog.loadDialog(player, dialogID, this);
