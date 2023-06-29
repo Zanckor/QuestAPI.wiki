@@ -1,6 +1,6 @@
 # Create quests and dialogs data driven
 
-Sicne you dont have a mod to add your own templates, you're just able to use QuestAPI templates (Or others if you have another mod dependient to QuestAPI)
+Since you dont have a mod to add your own templates, you're just able to use QuestAPI templates (Or others if you have another mod dependient to QuestAPI)
 
 The quest json structure is already explained in ["Create quest with template"](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template). Same to dialog json structure in [Create dialog](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog) so you just need to add your json to datapack folder.
 
