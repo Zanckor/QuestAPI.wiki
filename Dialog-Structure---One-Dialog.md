@@ -27,6 +27,7 @@
       ]
     }
   ],
+  "description": "Text example for §ndescription formatting§r. \\n \\nYou can add all formatting codes that Minecraft admits. As: \\n -§4Colors \\n -§lBold \\n -§mStrikethrough \\n -§nUnderline \\n -§oItalic \\n -Obfusc§kated",
   "identifier": "questapi"
 }
 ```
