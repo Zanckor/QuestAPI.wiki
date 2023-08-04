@@ -48,11 +48,6 @@ ADD_QUEST Type:
 
 ***
 
-* description: Text field to add a description of the quest. It may be Lore, information about the quest, or whatever data you want to add.
-* It allows [Formatting Codes](https://github.com/Zanckor/QuestAPI/wiki/Text-Formatting)
-
-***
-
 ## Structure Examples
 
 [Structure example - One dialog](https://github.com/Zanckor/QuestAPI/wiki/Dialog-Structure---One-Dialog)
