@@ -40,6 +40,15 @@ Since you want to create a quest based on a created template, you just need to a
 * **Type**: Type of the requirement, there is only XP, but you can create your own handlers.
 * **Requirements_min/max**: Player needs to be between both requirements to be able to get the quest.
 
+
+
+***
+
+ONLY FOR 1.4.0+
+* description: Text field to add a description of the quest. It may be Lore, information about the quest, or whatever data you want to add.
+* It allows [Formatting Codes](https://github.com/Zanckor/QuestAPI/wiki/Text-Formatting)
+
+
 ***
 ## Structure example: 
 ```{
@@ -96,7 +105,8 @@ Since you want to create a quest based on a created template, you just need to a
       "requirements_min": 0,
       "requirements_max": 10
     }
-  ]
+  ],
+  "description": "Text example for §ndescription formatting§r. \\n \\nYou can add all formatting codes that Minecraft admits. As: \\n -§4Colors \\n -§lBold \\n -§mStrikethrough \\n -§nUnderline \\n -§oItalic \\n -Obfusc§kated",
 }
 ```
 
