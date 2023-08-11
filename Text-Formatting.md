@@ -5,6 +5,9 @@ The system is actually the same as Minecraft Vanilla, just adding \\\\n to line 
 
 You can take a look there to check how to use [Formatting Codes](https://www.digminecraft.com/lists/color_list_pc.php)
 
+**Note: \\n for 1.19.x or below, \n (With space next to it) for 1.20.x or above
+
+
 ```JSON
   "description": 
 "Text example for §ndescription formatting§r. 
