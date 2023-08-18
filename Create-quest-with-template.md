@@ -4,7 +4,7 @@ Since you want to create a quest based on a created template, you just need to a
 
 ## Structure explained:
 
-* **ID**: Unique string to identify your quest, it hae to be the same that json name without .json extension.
+* **ID**: Unique string to identify your quest, it needs to be the same that json name without .json extension.
 
 * **Title**: Whatever title you want to be displayed on quest log and quest tracked screens.
 ***
