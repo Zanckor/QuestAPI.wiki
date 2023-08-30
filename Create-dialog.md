@@ -44,7 +44,8 @@ ADD_QUEST Type:
 * quest_id - Final id of your quest file. F.e. questapi.collect_items
 
 
-* IDENTIFIER: Unique identifier to use a specific dialog screen.
+
+IDENTIFIER: Unique identifier to use a specific dialog screen.
 
 ***
 
