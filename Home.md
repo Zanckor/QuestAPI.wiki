@@ -46,4 +46,4 @@ As a developer you don't need to worry about adding external files so users can 
 
 * [Add translatable components](https://github.com/Zanckor/QuestAPI/wiki/Translatable-Strings)
 
-Note: If you think that something can be improved, find any bug, or wanna point something not very intuitive you can DM me on Discord (Zanckor#6989)
+Note: If you think that something can be improved, find any bug, or wanna point something not very intuitive you can go through our [Discord](https://discord.gg/pBUACptquc)
