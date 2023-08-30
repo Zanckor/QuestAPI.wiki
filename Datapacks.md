@@ -13,3 +13,4 @@ If you're a Modpack maker, or you want to create a new modpack using QuestAPI, w
 ***
 
 * [Datapack Example](https://github.com/Zanckor/QuestAPI/releases/tag/Datapack)
+This example is not meant to be usable, is just an example for tree structure. If you want examples for dialogs or quests you should keep reading the wiki 
