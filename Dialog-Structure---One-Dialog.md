@@ -8,20 +8,20 @@
       "dialogText": "Hello adventurer, I need help with a task, would you help me?",
       "requirements": {
         "type": "QUEST",
-        "quest_id": "questapi.collect_items",
+        "quest_id": "questapi.dialog_file_name",
         "requirement_status": "NOT_OBTAINED"
       },
       "options": [
         {
           "text": "Sure, tell me what you need.",
           "type": "OPEN_DIALOG",
-          "global_id": "questapi.collect_items_dialog",
-          "dialog": 1,
+          "global_id": "questapi.dialog_file_name",
+          "dialog": 1
         },
         {
           "text": "No, sorry, I don\u0027t have time.",
           "type": "OPEN_DIALOG",
-          "global_id": "questapi.collect_items_dialog",
+          "global_id": "questapi.dialog_file_name",
           "dialog": 2
         }
       ]
