@@ -22,7 +22,7 @@
           "text": "No, sorry, I don\u0027t have time.",
           "type": "OPEN_DIALOG",
           "global_id": "questapi.collect_items_dialog",
-          "dialog": 2,
+          "dialog": 2
         }
       ]
     }
