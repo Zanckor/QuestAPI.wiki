@@ -6,7 +6,7 @@ The quest json structure is already explained in ["Create quest with template"](
 
 You need to keep next folder structure:
 
-![image](https://user-images.githubusercontent.com/47495541/225716596-d822116b-6cd5-497a-8151-7eb4f42c5597.png)
+![image](https://github.com/Zanckor/QuestAPI/assets/47495541/1030f94c-fa07-4065-87a7-ae04054aa19c)
 
 ***
 
