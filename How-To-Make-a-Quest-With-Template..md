@@ -67,9 +67,9 @@ You Can Make a Quest Without Making Anything Else, But We Recommend Starting By 
 ```
 # Structure explained:
 
-* ID : Unique String (Letters And Numbers) To Identify Your Quest. It Must Be The Same As Your File Name.
+* ID : Unique String To Identify Your Quest. It Must Be The Same As Your File Name. Note: ID must be in all lowercase letters with no spaces.
 
-* Tilte : The Title That Will Be Displayed For Your Quest In The Quest Log And Quest Tracking Screens.
+* Title : The Title That Will Be Displayed For Your Quest In The Quest Log And Quest Tracking Screens.
 
 * hasTimeLimit : Boolean (Meaning It Only Accepts True Or False Values) , Determines If You Want To Have A Timer On Your Quest, Meaning That If The Player Didn't Complete The Quest Within This Time He Will Fail The Quest.
 
