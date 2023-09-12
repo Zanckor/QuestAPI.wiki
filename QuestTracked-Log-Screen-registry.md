@@ -1,27 +1,43 @@
-If you wan't to use your own class on QuestLog/QuestTracked screens, there is a RegistryScreen that allows you to use your own Screen class instead of mine.
+## Custom Screens for QuestLog and QuestTracked in QuestAPI
 
-Player needs to select what screen they want with config files (Recommend to use Configured mod) just typing the identifier of your class.
+This customization allows players to select the screen they prefer for QuestLog and QuestTracked features. Keep in mind that this customization is specific to your mod, and other mods can use their own identifiers, avoiding compatibility issues. Modpack makers can provide different screen options for their users to choose from.
 
-*Note. This will only change to your specific mod, since another mod can use his own identifier, so If you are a ModPack maker this wont give you incompatibilities. User will just select between different screens.
+If you want to use your custom screens for the QuestLog and QuestTracked features in QuestAPI, you have the option to do so. This customization can be done on a per-mod basis, ensuring compatibility with other mods.
 
+### QuestTracked Screen
 
-## QuestTracked screen
-To create your own Screen, first of all you have to extend AbstractQuestTracked to your custom class.
+To create your own custom QuestTracked screen, follow these steps:
 
-## QuestLog screen
-Similar to QuestTracked, but you need to extend AbstractQuestLog.
-After that you will be forced to implement "modifyScreen" method, this is the class init.
+1. Create a custom class that extends `AbstractQuestTracked` for your QuestTracked screen.
 
+2. Player selection of the desired screen is done through config files. It is recommended to use a configured mod where players can simply type the identifier of your custom class.
 
-Now, to add your custom class. you'll have to registry it:
+3. Register your custom QuestTracked screen with the following code:
 
-```JAVA
-    public static void registerScreen() {
-            ScreenRegistry.registerQuestTrackedScreen(MOD_ID, new RenderQuestTracker());
-            ScreenRegistry.registerQuestLogScreen(MOD_ID, new QuestLog(Component.literal("quest_log_screen")));
-    }
+```java
+public static void registerScreen() {
+    ScreenRegistry.registerQuestTrackedScreen(MOD_ID, new RenderQuestTracker());
+}
 ```
 
+Replace **MOD_ID** with your mod's identifier. You can register multiple screens if needed, each with a different identifier.
 
-You can change "MOD_ID" to your custom identifier if you want to have multiple screens, or your MOD_ID if you will only use one.
-*Note. If you didn't registered your screen correctly, QuestAPI will display default screen instead and throw an exception.
+
+## QuestLog Screen
+
+
+Creating a custom QuestLog screen is similar to QuestTracked. Follow these steps:
+
+1. Create a custom class that extends AbstractQuestLog for your QuestLog screen.
+2. Implement the modifyScreen method, which initializes your custom QuestLog screen.
+3. Register your custom QuestLog screen with the following code:
+
+```JAVA
+public static void registerScreen() {
+    ScreenRegistry.registerQuestLogScreen(MOD_ID, new QuestLog(Component.literal("quest_log_screen")));
+}
+```
+
+Again, replace **MOD_ID** with your mod's identifier.
+
+> **Note:** If you haven't registered your screen correctly, QuestAPI will display the default screen and may throw an exception. Ensure proper registration to use your custom screens seamlessly.
