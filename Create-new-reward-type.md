@@ -1,4 +1,4 @@
-To create a new reward type to give player different type of rewards like command, teleport, etc... you need to create a YourReward class.
+If you want create a new reward type to give player different type of rewards like command, teleport, etc... you need to create a YourReward class.
 
 Create a new class that extends AbstractReward, then on your class add an handler method and your reward logic. 
 
@@ -7,6 +7,7 @@ Create a new class that extends AbstractReward, then on your class add an handle
 ## Item Reward Handler Example
 
 ```JAVA
+public class CommandReward extends AbstractReward {
     @Override
     public void handler(Player player, ServerQuest serverQuest) throws IOException {
         for (int rewardIndex = 0; rewardIndex < serverQuest.getReward().size(); rewardIndex++) {
@@ -19,12 +20,15 @@ Create a new class that extends AbstractReward, then on your class add an handle
             player.addItem(stack);
         }
     }
+}
 ```
 In this example, when player completes a quest, automatically earns the specified items on ServerQuest.json
 
 ***
 
-After that, you need to create your custom EnumClass implementing IEnumQuestReward.
+## Register your Handler
+
+Create your custom EnumClass that implements IEnumQuestReward.
 
 ```JAVA
 public enum EnumQuestReward implements IEnumQuestReward {
@@ -46,5 +50,6 @@ public enum EnumQuestReward implements IEnumQuestReward {
 
 ***
 
-Finally, whenever you want to use your dialog option, just put as an String your **ENUM** on **REWARD** inside quest .json.
+Now you can use your own RewardType inside your quests. Just create a .json and inside rewards - type, put your ENUM
+
 
