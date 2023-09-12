@@ -1,10 +1,12 @@
-## If you want to add QuestAPI as a Dependency to use inside your mod there is an example:
-[Video Tutorial](https://www.youtube.com/watch?v=S1Sj5oQHDSs)
+# Adding QuestAPI as a Dependency (Forge)
 
-### Step 1. Enable the retrieval of Cloudsmith hosted packages via Gradle
-Add this piece of code wherever inside your build.gradle:
+If you want to include QuestAPI as a dependency in your Forge mod, follow these steps:
 
-```
+## Step 1: Enable the retrieval of Cloudsmith hosted packages via Gradle
+
+Add the following code to your `build.gradle`:
+
+```gradle
 repositories {
   maven {
     url "https://dl.cloudsmith.io/public/questapi/QuestAPI/maven/"
@@ -12,21 +14,24 @@ repositories {
 }
 ```
 
-### Step 2. Add my dependency to your build.gradle:
+## Step 2: Add QuestAPI as a Dependency
 
-```
+Include QuestAPI in your 'build.gradle' dependencies and replace "version" with the specific version you want. For example:
+
+```gradle
 dependencies {
-  implementation fg.deobf('net.zanckor.questapi:QuestAPI:version')
+  implementation 'net.zanckor.questapi:forge:${mod_version}-${minecraft_version}'
 }
 ```
 
-You need to change "version" to whatever version you wanna add.
+Make sure to replace ${mod_version} and ${minecraft_version} with the appropriate version numbers.
 
-F.e. ```  implementation fg.deobf('net.zanckor.questapi:QuestAPI:1.3.0-1.19') ```
+F.e. 
+```gradle
+  implementation 'net.zanckor.questapi:forge:1.4.0-1.20.1'
+```
 
-
-How can I check what version I need to put?
-Go to CurseForge or Modrinth and check jar's name.
+You can typically find the required version by checking the name of the JAR file on CurseForge or Modrinth.
 
 ### CurseForge
 ![image](https://user-images.githubusercontent.com/47495541/233852513-e50f60b8-e09a-44e7-8e28-22f97abdd2dd.png)
@@ -36,8 +41,15 @@ Go to CurseForge or Modrinth and check jar's name.
 
 ***
 
-## How to solve common problems
-If you fail to initialize MinecraftForge api, go to your user profile and delete folders ".m2" and ".gradle"
+## Troubleshooting Common Issues
+
+If you encounter issues while initializing the MinecraftForge API, you can try the following steps:
  
+1. Delete the following folders in your user profile:
+> .m2
+> .gradle
+
 ![image](https://user-images.githubusercontent.com/47495541/234285009-f6c029bf-c02a-4638-87db-6da74f60bc7b.png)
+
+These steps should help resolve common problems with setting up QuestAPI as a dependency for your mod. If you need further assistance or encounter any issues, feel free to seek help on the QuestAPI community forums or Discord channel.
 
