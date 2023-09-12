@@ -24,9 +24,3 @@ If you're a Modpack maker, or you want to create a new modpack using QuestAPI, w
 
 * [Datapack Example](https://github.com/Zanckor/QuestAPI/releases/tag/Datapack)
 This example is not meant to be usable, is just an example for tree structure. If you want examples for dialogs or quests you should keep reading the wiki 
-
-### **Screen Registry**
-Discover how to set up **dialog screens** and **quest logs/tracking screens** to create an immersive experience for your modpack players:
-
-* [**Customizing the Dialog Screen**](https://github.com/Zanckor/QuestAPI/wiki/Dialog-Screen-Registry)
-* [**Managing Quest Logs and Tracking**](https://github.com/Zanckor/QuestAPI/wiki/QuestTracked-Log-Screen-Registry)
