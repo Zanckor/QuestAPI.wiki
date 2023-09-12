@@ -4,7 +4,9 @@ Similar to [quest requirement](https://github.com/Zanckor/QuestAPI/wiki/Create-n
 
 ## Dialog Read Requirement Handler Example
 
-```JAVA    @Override
+```JAVA    
+public class DialogRequirement extends AbstractDialogRequirement {
+    @Override
     public boolean handler(Player player, NPCConversation dialog, int option_id, Entity npc) throws IOException {
         NPCDialog.DialogRequirement requirement = dialog.getDialog().get(option_id).getServerRequirements();
         String requirementType = requirement.getType();
@@ -36,6 +38,7 @@ Similar to [quest requirement](https://github.com/Zanckor/QuestAPI/wiki/Create-n
         LocateHash.currentDialog.put(player, dialog_id);
         SendQuestPacket.TO_CLIENT(player, new DisplayDialog(dialog, dialog_id, player));
     }
+}
 ```
 
 In this example, when player wants to change dialog with DialogOptions its checked if it have read or not an specific dialog on read-dialog's folder, inside player-data.
