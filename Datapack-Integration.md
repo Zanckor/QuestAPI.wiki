@@ -20,5 +20,5 @@ Easily create **quests** and **dialogues** with pre-made templates:
 * [**Registering Files**](https://github.com/Zanckor/QuestAPI/wiki/Register-File-Templates)
 
 
-* [**Datapack Example**](https://github.com/Zanckor/QuestAPI/releases/tag/Datapack)
+[**Datapack Example**](https://github.com/Zanckor/QuestAPI/releases/tag/Datapack)
 This example is not meant to be usable, is just an example for tree structure. If you want examples for dialogs or quests you should keep reading the wiki 
