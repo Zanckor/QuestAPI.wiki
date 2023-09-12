@@ -1,7 +1,6 @@
 # For Modpack Makers
 
-You Can Make a Quest Without Making Anything Else, But We Recommend Starting By Doing NPCs And Dialogues As This Is The Only Way To Give The Quests To Players Besides Commands.
-
+If you don't want to use code you can still use datapacks. 
 
 
 # A Structure Example For The Quest:
@@ -67,67 +66,67 @@ You Can Make a Quest Without Making Anything Else, But We Recommend Starting By 
 ```
 # Structure explained:
 
-* ID : Unique String To Identify Your Quest. It Must Be The Same As Your File Name. Note: ID must be in all lowercase letters with no spaces.
+* ID : Unique string to identify your quest. It must be the same as your file name. Note: ID must be in all lowercase letters with no spaces.
 
-* Title : The Title That Will Be Displayed For Your Quest In The Quest Log And Quest Tracking Screens.
+* Title : The title that will be displayed for your quest in the quest log and quest tracking screens.
 
-* hasTimeLimit : Boolean (Meaning It Only Accepts True Or False Values) , Determines If You Want To Have A Timer On Your Quest, Meaning That If The Player Didn't Complete The Quest Within This Time He Will Fail The Quest.
+* hasTimeLimit : boolean , Determines If You Want To Have A Timer On Your Quest, Meaning That If The Player Didn't Complete The Quest Within This Time He Will Fail The Quest. F.e: if you put false the quest wont have a time limit, if you put true the quest will be needed to be finished in the time limit, or will be failed
 
-* timeLimitInSeconds: Integer (Number) Of How Long Your Time Limit Is. This Number Will Not Matter If hasTimeLimit Is False.
-
----
-* Goals: List Of Goals Of Your Quest. The Goals Have No Order Meaning The Complete The Goals In Any Preferd Order.
-
-* Type: Type Of Your Quest Goals , you can take a look on `example - common - handler - questtype` To Check What Each Handler Does. Goal types:
-
-> * INTERACT_ENTITY : This Goal Is Completed By Interacting With The Given Entity For The Given Amount Of Times. Just A Right Click Is Counted As Interaction
-
-> * KILL : This Goal Is Completed By Killing The Given Entinty For The Given Amount Of Times.
-
-> * MOVE_TO : This Goal Is Completed By Visting The Given Coordinates .
-
-> * COLLECT : This Goal Is Completed By Collecting The Given Amount Of The Given Item.
-
-> * COLLECT_WITH_NBT : Is Like `COLLECT` But With NBT.
-
-> * XP : This Goal Is Completed By Collecting The Given Amount Of XP
-
-* Target : The Tag ( Name ) Of The Target. It Is Written In "MODID:ITEMNAME" , Example: For `Kill` "minecraft:creeper" For `COLLECT` "minecraft:iron_ingot"
-
-You Can Leave This Empty For `XP` 
-
-As For `"MOVE_TO"` The Target Is The Coordinates That Apear On The Quest Log And The Real Coordinates That You Should Go To Complete The Goal Are Determined By `"additionalListData"`
-
-* Amount : The Amount Of The Given Task The Player Should Do To Complete The Goal. Example For `"KILL"` It Is The Number Of Times The Player Should Kill A Given Entity To Complete The Goal. NOTE: The Does Nothing To `"MOVE_TO"`.
+* timeLimitInSeconds: Integer of how long your time limit is. This number will not matter if hasTimeLimit is false.
 
 ---
+* Goals: List of goals of your quest. the goals have no order meaning the complete the goals in any preferd order.
 
-* Rewards: A List Of Rewards The Player Will Earn When He Completes The Quest.
+* Type: Type of your quest goals , you can take a look on `example - common - handler - questtype` to vheck what each handler does. Goal Types:
 
- Type: The Type Of The Reward. The Allowed Values Are:
+> * INTERACT_ENTITY : Completed by interacting with the given entity for the given amount of times. Just a Right Click is counted as interaction
 
-> * COMMAND: Make The Given Command Run When The Player Completes The Quest.
+> * KILL : Completed by killing the given entity for The Given Amount Of Times.
 
-> * ITEM: Give The Given Item To The Player When He Completes The Quest.
+> * MOVE_TO : Completed By Visting The Given Coordinates. Note: It has a 10x10x10 failure coord, which means if you put 100, 100, 100, and the player is in 90,90,90, he will complete the goal.
 
-> * LOOT_TABLE: Gives All The Items In The Given Loot Table To The Player When He Completes The Quest.
+> * COLLECT : Completed by collecting the given amount of the given item.
 
-> * QUEST: Makes The Given Quest Instantly Active When The Player Completes The Quest.
+> * COLLECT_WITH_NBT : Is like `COLLECT` but with NBT.
 
-> * XP: Give The Given Amount Of Xp To The Player When He Completes The Quest.
+> * XP : Completed by collecting the given amount of XP.
 
-* Tag: Similar To Target Of Goals, It Needs To Be Minecraft tag. In `"COMMAND"` This Will Be The Command That Will Run. In `"ITEM"` This Will Be The Item Given To The Player. In `"LOOT_TABLE"` This Will Be The Name Of The Loot Table. In `"QUEST"` This Will Be The Name Of The Quest To Start. You Can Leave This Empty When Using `"XP"` For Now.
+* Target : The tag of the target. It is written in "MODID:ITEMNAME" , Example: For `Kill` "minecraft:creeper" for `COLLECT` "minecraft:iron_ingot"
 
+You can leave this empty for `XP` 
 
-* Amount: Quantity of the reward player will earn. This Is Counted In XP Points When Using `"XP"`. This Is The Nuber Of Rolls When Using `"LOOT_TABLE"`
-This Does Nothing When Using `"QUEST"` Or `"COMMAND"`
+As for `"MOVE_TO"` the target ts the coordinates that Apear on the quest log and the real coordinates that you Should go to in order to complete the goal are determined by `"additionalListData"`
+
+* Amount : The amount of the given task the player should do to complete the goal. Example: For `"KILL"` it is the number of times the player should kill a given entity to complete the goal. NOTE: This does nothing to `"MOVE_TO"`.
 
 ---
-* Requirements: A List Of Requirements A Player Needs To Get The quest. Do Not Confuse With Dialog Requirement.
 
-* Type: Type Of Requirement, There Is Only XP, But You Can Create Your Own Handlers.
+* Rewards: A list of rewards the player will earn when he completes the quest.
 
-* Requirements_min/max: The Values The Player Needs To Be Between To Be Able To Get The Quest.
+ Type: The type of the reward. The allowed values are:
+
+> * COMMAND: Make the given command run when the player completes the quest.
+
+> * ITEM: Give the given item to the player when he completes the quest.
+
+> * LOOT_TABLE: Gives all the items in the given loot table to the player when he completes the quest.
+
+> * QUEST: Makes the given quest instantly active when the player completes the quest.
+
+> * XP: Give the given amount of Xp levels to the player when he completes the quest.
+
+* Tag: Similar to target of Goals, it needs to be a Minecraft tag. In `"COMMAND"` this will be the command that will run. In `"ITEM"` this will be the item given to the player. In `"LOOT_TABLE"` this will be the name of the loot table. In `"QUEST"` this will be the name of the quest to start. You can leave this empty when using `"XP"` for now.
+
+
+* Amount: Quantity of the reward the player will earn. This is counted in XP levels when using `"XP"`. This is the Number of rolls when using `"LOOT_TABLE"`
+This does nothing when using `"QUEST"` Or `"COMMAND"`.
+
+---
+* Requirements: A list of requirements A player needs to get the quest. Do not confuse it with dialog requirements.
+
+* Type: Type of requirement, there is only XP, but uou can create your own handlers.
+
+* Requirements_min/max: The values the player needs to be between to be able to get the quest.
 
 ---
 
@@ -141,7 +140,7 @@ It allows [Formatting Codes](https://github.com/Zanckor/QuestAPI/wiki/Text-Forma
 
 # Resource Locations
 
-Quest files that will be used by the server as template to give quests have to go in `resources/data/<modid>/quest`.
+Quest files that will be used by the server as templates to give quests have to go in `resources/data/<modid>/quest`.
 
 # Registry json files
 
