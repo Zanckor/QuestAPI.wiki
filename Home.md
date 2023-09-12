@@ -20,6 +20,6 @@ Discover QuestAPI for Minecraft Fabric and see how you can create quests and dia
 
 Utilize QuestAPI to enhance your modpack's player experience. Explore datapack integration, customize dialog screens, and more.
 
-* [**Modpack Start**](https://github.com/Zanckor/QuestAPI/wiki/Datapack-Integration)
+* [**Datapack Integration**](https://github.com/Zanckor/QuestAPI/wiki/Datapack-Integration)
 
 If you have suggestions, encounter any bugs, or want to provide feedback, please join our [**Discord community**](https://discord.gg/pBUACptquc).
