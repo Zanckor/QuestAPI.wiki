@@ -1,15 +1,14 @@
 If you want to create a new quest as a quest template to create your custom quest easily, first of all you need to create a quest type:
 
-Create a new class that extends AbstractQuest, like any example on on `example - handler - goaltype`.
+Create a new class that extends ForgeAbstractGoal or FabricAbstractGoal, like any example on on `example - handler - goaltype`.
 After that you just need to add an handler method (Implementation of AbstractQuest), and do whatever you want.
-
 
 ***
  
 ## Kill Handler Example
 
 ```JAVA
-public class KillGoal extends AbstractGoal {
+public class KillGoal extends ForgeAbstractGoal {
     public void handler(ServerPlayer player, Entity entity, Gson gson, File file, UserQuest userQuest, int indexGoal, Enum questType) throws IOException {
         userQuest = (UserQuest) GsonManager.getJsonClass(file, UserQuest.class);
         UserGoal questGoal = userQuest.getQuestGoals().get(indexGoal);
@@ -47,9 +46,10 @@ In this example, I check every target on target list, and if last killed mob by 
 
 ***
 
-To display correctly your goal in screen, you need to make YourCusomTargetType.class, so it won't look like ```entity.minecraft.cow 0/1```.
+## Displaying Custom Goal Targets
 
-You need to make a new class that extends AbstractTargetType, like any example on `example - handler - targettype`.
+To display your custom goal targets correctly, create a custom target type class that extends AbstractTargetType.
+
 After that you just need to add an handler method, target method and renderTarget method (Implementation of AbstractTargetType).
 
 First handler returns how you wanna it look like on HUD or QuestLog screen. ```Cow 0/1```
@@ -96,8 +96,9 @@ renderTarget is used for render the target in Screens. F.e. Iron Ingot 0/1 (Ingo
 
 ***
 
+## Registering Custom Enums
 
-After that, you need to create your custom EnumClass implementing IEnumQuestGoal, and inside create another EnumTargetType implementing IEnumTargetType, to register your GoalType + TargetType:
+Create your custom EnumClass that implements IEnumQuestGoal, and inside create another EnumTargetType that implements IEnumTargetType, to register your GoalType + TargetType:
 
 ```JAVA
 public enum YourEnumGoalType implements IEnumQuestGoal{
@@ -136,8 +137,11 @@ public enum YourEnumGoalType implements IEnumQuestGoal{
 
 ***
 
-Finally, you need to create an event to run your GoalHandler, so it can increment the progress.
-You just need to check what event should you put to run the code. F.e. If is kill related goal, it should run every time an entity dies.
+## Handling Custom Goal Events
+
+Create an event to handle your custom goal events, such as when an entity is killed. Use the appropriate Forge/Fabric event to trigger your custom goal handler code.
+
+Forge Example: 
 
 ```JAVA
 @Mod.EventBusSubscriber(modid = QuestApiMain.MOD_ID, bus = Mod.EventBusSubscriber.Bus.FORGE)
@@ -151,11 +155,23 @@ public class KillEvent {
 }
 ```
 
+Fabric Example:
+
+```JAVA
+public static void killQuest(){
+   ServerEntityCombatEvents.AFTER_KILLED_OTHER_ENTITY.register((world, entity, killedEntity) -> {
+     if (!(entity instanceof ServerPlayer player)) return;
+
+     NetworkServerHandler.questHandler(KILL, player, killedEntity);
+   }
+}
+```
 
 ***
 
-Now you can use your own GoalType inside your quests.
-Just create a .json and inside goals - type, put your ENUM:
+## Using Your Custom Goal Type
+
+In your quest JSON files, use your custom goal type by specifying it in the "goals" section like this:
 
 ```
   "goals": [
