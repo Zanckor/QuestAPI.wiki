@@ -1,23 +1,24 @@
-In the case that you don't like how a screen is on base QuestAPI, there is a RegistryScreen that allows you to use your own Screen class on dialogs instead of mine.
-You can use it per mod, so all your dialog screens will change, just adding your MOD_ID. Other way is writing a unique identifier that allows you to change the screen to determined dialogs.
+### Custom Dialog Screens in QuestAPI
+## Only for DEVS
 
-*Note. This will only change to your specific mod, since another mod can use his own identifier, so If you are a ModPack maker this wont give you incompatibilities. Both mods will just have different screens.
+If you wish to use your own custom dialog screens instead of the default ones provided by QuestAPI, you have the option to do so. This customization can be done on a per-mod basis, ensuring compatibility with other mods.
 
-To create your own DialogScreen , first of all you have to extend AbstractDialog to your custom class.
-After that you will be forced to implement "modifyScreen" method, this is the class init.
+To create your custom DialogScreen, follow these steps:
 
-Next of that, to add your custom class. you'll have to registry it:
+1. Create a custom class that extends `AbstractDialog` for your dialog screen.
+2. Implement the `modifyScreen` method within your custom class. This method initializes your custom screen.
 
-```JAVA
-    public static void registerScreen() {
-        ScreenRegistry.registerDialogScreen(MOD_ID, new DialogScreen(Component.literal("dialog_screen")));
-    }
+Next, you need to register your custom screen for use within your mod:
+
+```java
+public static void registerScreen() {
+    ScreenRegistry.registerDialogScreen(MOD_ID, new DialogScreen(Component.literal("dialog_screen")));
+}
 ```
 
-You can change "MOD_ID" to your quest identifier if you want to have multiple screens, or your MOD_ID if you will only use one.
+Replace **MOD_ID** with your mod's identifier. You can register multiple screens if needed, each with a different identifier.
 
-
-To use your screen to a specific dialog, you need to add your identifier, the first parameter of ScreenRegistry, on Dialog.json:
+To associate your custom screen with a specific dialog, make sure to include your identifier (the first parameter used in ScreenRegistry.registerDialogScreen) in your Dialog.json file like this:
 
 ```JSON
 {
@@ -55,5 +56,4 @@ To use your screen to a specific dialog, you need to add your identifier, the fi
 }
 ```
 
-*Note. If you dont add a identifier parameter to your .json it'll be automatically replaced with your modid.
-*Note. If you didn't registered your screen correctly, QuestAPI will display default screen instead and throw an exception, so if you want to use default screen without exceptions just put "questapi" identifier.
+If you forget to add an identifier parameter to your .json, it will be automatically replaced with your mod's identifier (modid). Keep in mind that if you haven't registered your screen correctly, QuestAPI will display the default screen and may throw an exception. To use the default screen without exceptions, simply put "questapi" as the identifier.
