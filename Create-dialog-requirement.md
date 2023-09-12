@@ -45,7 +45,9 @@ In this example, when player wants to change dialog with DialogOptions its check
 
 ***
 
-After that, you need to create your custom EnumClass implementing IEnumDialogReq
+## Creating EnumClass
+
+Create your custom EnumClass that implements IEnumDialogReq to register your requirement.
 
 ```JAVA
 public enum EnumDialogReq implements IEnumDialogReq {
@@ -68,4 +70,4 @@ public enum EnumDialogReq implements IEnumDialogReq {
 
 ***
 
-**Note that this only works with dialog requirement, not quest, even if the player dont has the requirements will be able to obtain the quest with other methods like commands.**
+> **Important:** Works with dialog requirement, not quest requirement.**
