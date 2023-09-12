@@ -93,5 +93,3 @@ Enhance the player experience in your modpack by incorporating **translatable co
 * [**Adding Translatable Strings**](https://github.com/Zanckor/QuestAPI/wiki/Translatable-Strings)
 
 If you have suggestions for improvements, encounter any bugs, or want to provide feedback, please join our [**Discord community**](https://discord.gg/pBUACptquc).
-
-This revamped page offers a cleaner and more organized layout for both developers and modpack makers navigating your QuestAPI documentation in the context of Minecraft Forge. Feel free to customize it further to match your mod's unique style and branding.
