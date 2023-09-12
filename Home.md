@@ -8,13 +8,13 @@ Welcome to the QuestAPI Wiki for Minecraft, an API designed to empower modders a
 
 Explore QuestAPI for Minecraft Forge and learn how to create quests and dialogues tailored to your mod.
 
-* [**Forge Start**](https://github.com/Zanckor/QuestAPI/wiki/Forge-Setup)
+* [**Forge Start**](https://github.com/Zanckor/QuestAPI/wiki/Forge-Start)
 
 ### **For Fabric Developers (Devs)**
 
 Discover QuestAPI for Minecraft Fabric and see how you can create quests and dialogues for your Fabric mods.
 
-* [**Fabric Start**](https://github.com/Zanckor/QuestAPI/wiki/Fabric-Setup)
+* [**Fabric Start**](https://github.com/Zanckor/QuestAPI/wiki/Fabric-Start)
 
 ### **For Modpack Makers**
 
