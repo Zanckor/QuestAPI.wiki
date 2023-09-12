@@ -24,6 +24,7 @@ Collect With NBT Goal is similar to Collect Goal but you can specify the require
       "additionalClassData": {
         "display": "Iron"
       }
+}
 ```
 
 In ``additionalClassData`` goes the **Tags**.
