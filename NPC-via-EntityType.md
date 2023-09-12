@@ -1,9 +1,10 @@
-If you want to create an entity that gives quests to players, you can use dialogs and entity_type_list.
-It is a json that declares what type of entity types display players dialogs.
+### EntityType JSON Structure
 
-This type of files store a list of dialogs that can be displayed when player interacts one of entity_types.
-
-***
+| Field               | Description                                                           | Example                                     |
+| ------------------- | --------------------------------------------------------------------- | ------------------------------------------- |
+| **ID**              | A unique identifier for the entity type.                               | `"id": "example_entity_type"`             |
+| **Entity Type**     | A list of EntityTypes that trigger the display of dialogs when interacted with by players. | `"entity_type": ["minecraft:cat"]`       |
+| **Dialog List**     | A list of dialogs that can be displayed when players interact with the specified entity types. Note that the dialog list entries must include the modid/datapack and id of the dialogs. | `"dialog_list": ["questapi.collect_items_dialog"]` |
 
 JSON structure explained:
 
@@ -19,15 +20,8 @@ JSON structure explained:
 }
 ```
 
-Entity type is a list of EntityTypes that, when interacted by player, displays randomly one dialog from dialog_list.
+### Resource Locations
 
-Dialog list, also a list, but determines what dialogs can be displayed. Note that it needs to be final string, not just id, it needs to be modid/datapack + id
+EntityType JSON files are placed in `resources/data/<modid>/questapi/npc/entity_type_list` and serve as templates for the server to provide quests.
 
-id needs to be exactly the same as file_name
-
-# Resource Locations
-
-## EntityType (.json)
-Files that will be used by the server as template to give quests have to go in `resources/data/<modid>/npc/entity_type_list`.
-
-*Note: If you also have compound_tag_lists, be careful using both at same time. I do not recommend have a compound_tag_list to EntityType villager and entity_type_list also with villager type. It may cause bugs.
+*Note: When using both compound_tag_lists and entity_type_list, exercise caution to avoid potential issues. It is not recommended to have a compound_tag_list for EntityType "villager" and also have entity_type_list entries with "minecraft:villager" as it may lead to bugs.*
