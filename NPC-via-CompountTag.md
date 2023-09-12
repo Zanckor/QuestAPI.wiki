@@ -29,7 +29,7 @@ NBT conditions are objects that include the following fields:
 
 ### Resource Locations
 
-CompoundTag JSON files are placed in `resources/data/<modid>/npc/compound_tag_list` and serve as templates for server use.
+CompoundTag JSON files are placed in `resources/data/<modid>/questapi/npc/compound_tag_list` and serve as templates for server use.
 
 ***
 
