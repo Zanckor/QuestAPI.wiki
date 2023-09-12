@@ -2,7 +2,7 @@
 
 ![QuestAPI Logo](https://beeimg.com/images/v19484368184.png)
 
-## **For Developers (Devs)**
+# **For Forge Developers (Devs)**
 
 Welcome to the QuestAPI Wiki for Minecraft Forge, an API designed to empower modders to effortlessly craft immersive **quests** and **dialogues** within the Minecraft world.
 
@@ -38,6 +38,10 @@ Ensure your players can read and engage with dialogues through **NPCs**:
 * [**Using NPCs via EntityTypes**](https://github.com/Zanckor/QuestAPI/wiki/NPC-via-EntityType)
 
 
+# **For Fabric Developers (Devs)**
+
+Welcome to the QuestAPI Wiki for Minecraft Fabric, an API designed to empower modders to effortlessly craft immersive **quests** and **dialogues** within the Minecraft world.
+
 * [**Fabric Setup**](https://github.com/Zanckor/QuestAPI/wiki/Fabric-Setup)
 
 ### **Create Quests and Dialogues**
@@ -67,7 +71,7 @@ Ensure your players can read and engage with dialogues through **NPCs**:
 * [**Using NPCs via EntityTypes**](https://github.com/Zanckor/QuestAPI/wiki/NPC-via-EntityType)
 
 
-## **For Modpack Makers**
+# **For Modpack Makers**
 
 QuestAPI not only serves developers but also offers great utility for modpack makers who want to enhance the player experience in their modpacks.
 
