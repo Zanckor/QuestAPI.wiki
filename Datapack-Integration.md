@@ -12,15 +12,13 @@ If you're a Modpack maker, or you want to create a new modpack using QuestAPI, w
 
 ***
 
-* Add quest and dialogs
-  * [Create quests and dialogs data driven](https://github.com/Zanckor/QuestAPI/wiki/Create-quests-and-dialogs-data-driven)
-***
+### **Create Quests and Dialogues**
+Easily create **quests** and **dialogues** with pre-made templates:
 
-* Add npc to display dialogs to players
-  * [Create quest with template](https://github.com/Zanckor/QuestAPI/wiki/Create-quest-with-template)
-  * [Create dialog with template](https://github.com/Zanckor/QuestAPI/wiki/Create-dialog)
+* [**Creating Quests with Templates**](https://github.com/Zanckor/QuestAPI/wiki/Create-Quest-with-Template)
+* [**Designing Dialogues with Templates**](https://github.com/Zanckor/QuestAPI/wiki/Create-Dialogue)
+* [**Registering Files**](https://github.com/Zanckor/QuestAPI/wiki/Register-File-Templates)
 
-***
 
-* [Datapack Example](https://github.com/Zanckor/QuestAPI/releases/tag/Datapack)
+* [**Datapack Example**](https://github.com/Zanckor/QuestAPI/releases/tag/Datapack)
 This example is not meant to be usable, is just an example for tree structure. If you want examples for dialogs or quests you should keep reading the wiki 
