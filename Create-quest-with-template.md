@@ -6,7 +6,7 @@ When creating a quest using a predefined template, you'll work with a JSON file 
 
 | Field                  | Description                                            | Example                    |
 |------------------------|--------------------------------------------------------|----------------------------|
-| **ID**                 | Unique string to identify your quest. Can't have uppercase or spaces                | `"id": "example_quest"`    |
+| **ID**                 | Unique string to identify your quest. Can't have uppercase or spaces. **Needs to be exactly the same that the file name**                | `"id": "example_quest"`    |
 | **Title**              | The title displayed on the quest log and screens.    | `"title": "Example Quest"` |
 | **Time Limit**         | Determine if the quest has a time limit.             | `"hasTimeLimit": false`     |
 |                        | Time limit in seconds (0 for no limit).              | `"timeLimitInSeconds": 0`  |
