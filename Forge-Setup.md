@@ -9,7 +9,7 @@ Add the following code to your `build.gradle`:
 ```gradle
 repositories {
   maven {
-    url "https://dl.cloudsmith.io/public/questapi/Forge_QuestAPI/maven/"
+    url "https://dl.cloudsmith.io/public/questapi/QuestAPI_Forge/maven/"
   }
 }
 ```
