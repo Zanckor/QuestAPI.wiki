@@ -21,6 +21,7 @@ Include QuestAPI in your 'build.gradle' dependencies and replace "version" with 
 ```gradle
 dependencies {
   implementation 'net.zanckor.questapi:forge:${mod_version}-${minecraft_version}'
+  implementation 'net.zanckor.questapi:common:${mod_version}-${minecraft_version}'
 }
 ```
 
@@ -29,6 +30,7 @@ Make sure to replace ${mod_version} and ${minecraft_version} with the appropriat
 F.e. 
 ```gradle
   implementation 'net.zanckor.questapi:forge:1.4.0-1.20.1'
+  implementation 'net.zanckor.questapi:common:1.4.0-1.20.1'
 ```
 
 You can typically find the required version by checking the name of the JAR file on CurseForge or Modrinth.
