@@ -1,4 +1,4 @@
-# **Welcome to the QuestAPI Wiki (Minecraft Edition)!**
+# **Welcome to the QuestAPI Wiki!**
 
 ![QuestAPI Logo](https://beeimg.com/images/v19484368184.png)
 
