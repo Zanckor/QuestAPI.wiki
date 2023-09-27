@@ -17,7 +17,13 @@ Easily create **quests** and **dialogues** with pre-made templates:
 
 * [**Creating Quests with Templates**](https://github.com/Zanckor/QuestAPI/wiki/Create-Quest-with-Template)
 * [**Designing Dialogues with Templates**](https://github.com/Zanckor/QuestAPI/wiki/Create-Dialogue)
-* [**Registering Files**](https://github.com/Zanckor/QuestAPI/wiki/Register-File-Templates)
+
+
+### **Granting Players Access to Dialogues**
+Ensure your players can read and engage with dialogues through **NPCs**:
+
+* [**Utilizing NPCs via CompoundTags**](https://github.com/Zanckor/QuestAPI/wiki/NPC-via-CompoundTag)
+* [**Using NPCs via EntityTypes**](https://github.com/Zanckor/QuestAPI/wiki/NPC-via-EntityType)
 
 
 [**Datapack Example**](https://github.com/Zanckor/QuestAPI/releases/tag/Datapack)
