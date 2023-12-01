@@ -2,6 +2,7 @@
 
 ```
 {
+  "conversationID": "questapi.example_dialog", ##IMPORTANT, THIS IS ONLY FOR 4.1+
   "dialog": [
     {
       "id": 0,
